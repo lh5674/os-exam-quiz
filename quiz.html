@@ -1909,26 +1909,123 @@ video {
     prac: { type: 'ALL', kp: 'ALL', status: 'ALL', search: '', idx: 0 }
   };
 
-  function loadState() {
+  const accountConfig = document.getElementById('account-progress');
+  const account = accountConfig ? JSON.parse(accountConfig.dataset.config) : null;
+  const pendingKey = STORAGE_KEY + '_pending';
+  let saved = account?.saved;
+  let pending = [];
+  let syncing = false;
+
+  function readStorage(storage, key) {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (parsed && typeof parsed === 'object') {
-          state.results = parsed.results || {};
-          state.bookmarks = parsed.bookmarks || {};
-        }
-      }
-    } catch (e) {}
+      return JSON.parse(storage.getItem(key));
+    } catch (error) {
+      return null;
+    }
   }
 
-  function saveState() {
+  function persistPending() {
+    try {
+      sessionStorage.setItem(pendingKey, JSON.stringify(pending));
+    } catch (error) {}
+  }
+
+  function applyPending() {
+    state.results = { ...saved.results };
+    state.bookmarks = { ...saved.bookmarks };
+    let generation = saved.generation;
+    for (const change of pending) {
+      if (change.generation !== generation) continue;
+      if (change.action === 'reset') {
+        state.results = {};
+        state.bookmarks = {};
+        generation++;
+      } else if (change.action === 'import') {
+        state.results = { ...change.results, ...state.results };
+        state.bookmarks = { ...change.bookmarks, ...state.bookmarks };
+      } else {
+        Object.assign(state.results, change.results);
+        Object.assign(state.bookmarks, change.bookmarks);
+      }
+    }
+    return generation;
+  }
+
+  function loadState() {
+    const local = readStorage(localStorage, STORAGE_KEY);
+    if (!account) {
+      state.results = local?.results || {};
+      state.bookmarks = local?.bookmarks || {};
+      return;
+    }
+    pending = readStorage(sessionStorage, pendingKey) || [];
+    if (local && saved.generation === 0 && !pending.some(change => change.action === 'import')) {
+      pending.unshift({
+        action: 'import', generation: 0,
+        results: local.results || {}, bookmarks: local.bookmarks || {}
+      });
+      persistPending();
+    }
+    applyPending();
+  }
+
+  function saveState({ results = {}, bookmarks = {}, action = 'merge' } = {}) {
+    if (account) {
+      const generation = saved.generation + pending.filter(change => change.action === 'reset').length;
+      pending.push({ action, generation, results, bookmarks });
+      persistPending();
+      syncProgress();
+      return;
+    }
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
-        results: state.results,
-        bookmarks: state.bookmarks
+        results: state.results, bookmarks: state.bookmarks
       }));
-    } catch (e) {}
+    } catch (error) {}
+  }
+
+  async function syncProgress(refresh = false) {
+    if (!account || syncing || (!refresh && !pending.length)) return;
+    syncing = true;
+    const status = document.getElementById('progress-sync-status');
+    const before = JSON.stringify([state.results, state.bookmarks]);
+    let resetElsewhere = false;
+    try {
+      if (refresh && !pending.length) {
+        const response = await fetch('/api/progress');
+        if (!response.ok) throw new Error('Progress unavailable');
+        saved = await response.json();
+      }
+      while (pending.length) {
+        const change = pending[0];
+        status.textContent = '正在同步…';
+        const response = await fetch('/api/progress', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-CSRF-Token': account.csrf },
+          body: JSON.stringify(change)
+        });
+        if (!response.ok && response.status !== 409) throw new Error('Progress unavailable');
+        saved = await response.json();
+        pending.shift();
+        if (response.status === 409 && change.action !== 'import') resetElsewhere = true;
+        persistPending();
+        if (change.action === 'import') {
+          try { localStorage.removeItem(STORAGE_KEY); } catch (error) {}
+        }
+      }
+      status.textContent = resetElsewhere ? '进度已在另一设备重置，已载入最新记录' : '进度已同步';
+    } catch (error) {
+      status.textContent = '同步失败，将自动重试';
+    } finally {
+      applyPending();
+      if (before !== JSON.stringify([state.results, state.bookmarks])) {
+        updateHeaderStats();
+        renderKpGrid();
+        if (state.tab === 'practice' && !document.activeElement.matches('input, textarea')) renderPractice();
+        if (state.tab === 'bank') renderBank();
+      }
+      syncing = false;
+    }
   }
 
   function escapeHtml(s) {
@@ -2337,7 +2434,7 @@ video {
       b.addEventListener('click', () => {
         const val = b.dataset.tf === 'true';
         state.results[q.id] = { correct: val === q.ans, userAns: val };
-        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+        saveState({ results: { [q.id]: state.results[q.id] } }); updateHeaderStats(); renderKpGrid(); renderPractice();
       });
     });
 
@@ -2345,7 +2442,7 @@ video {
       b.addEventListener('click', () => {
         const val = +b.dataset.mc;
         state.results[q.id] = { correct: val === q.ans, userAns: val };
-        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+        saveState({ results: { [q.id]: state.results[q.id] } }); updateHeaderStats(); renderKpGrid(); renderPractice();
       });
     });
 
@@ -2355,7 +2452,7 @@ video {
         const vals = Array.from(card.querySelectorAll('[data-fb-idx]')).map(inp => inp.value.trim());
         const allMatch = q.blanks.every((b, i) => checkBlankMatch(vals[i], b));
         state.results[q.id] = { correct: allMatch, userAns: vals };
-        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+        saveState({ results: { [q.id]: state.results[q.id] } }); updateHeaderStats(); renderKpGrid(); renderPractice();
       });
     }
 
@@ -2365,7 +2462,7 @@ video {
         const txt = document.getElementById('sa-input').value;
         const prevCorrect = state.results[q.id]?.correct ?? true;
         state.results[q.id] = { correct: prevCorrect, userAns: txt };
-        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+        saveState({ results: { [q.id]: state.results[q.id] } }); updateHeaderStats(); renderKpGrid(); renderPractice();
       });
     }
 
@@ -2376,13 +2473,13 @@ video {
         if (q.type === 'SA' || q.type === 'APP') ua = document.getElementById('sa-input')?.value || '';
         if (q.type === 'FB') ua = Array.from(card.querySelectorAll('[data-fb-idx]')).map(inp => inp.value.trim());
         state.results[q.id] = { correct: ok, userAns: ua };
-        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+        saveState({ results: { [q.id]: state.results[q.id] } }); updateHeaderStats(); renderKpGrid(); renderPractice();
       });
     });
 
     document.getElementById('btn-bm').addEventListener('click', () => {
       state.bookmarks[q.id] = !state.bookmarks[q.id];
-      saveState(); updateHeaderStats(); renderPractice();
+      saveState({ bookmarks: { [q.id]: state.bookmarks[q.id] } }); updateHeaderStats(); renderPractice();
     });
 
     document.getElementById('btn-prev').addEventListener('click', () => {
@@ -2549,6 +2646,7 @@ video {
 
     let objScore = 0, objTotal = 0, subjTotal = 0;
     const wrongIds = [];
+    const results = {};
     examSession.items.forEach(q => {
       const ans = examSession.answers[q.id];
       if (q.type === 'TF' || q.type === 'MC' || q.type === 'FB') {
@@ -2559,12 +2657,12 @@ video {
         else ok = Array.isArray(ans) && q.blanks.every((b, i) => checkBlankMatch(ans[i], b));
         if (ok) objScore += q.pts;
         else wrongIds.push(q.id);
-        state.results[q.id] = { correct: ok, userAns: ans };
+        results[q.id] = state.results[q.id] = { correct: ok, userAns: ans };
       } else {
         subjTotal += q.pts;
       }
     });
-    saveState(); updateHeaderStats(); renderKpGrid();
+    saveState({ results }); updateHeaderStats(); renderKpGrid();
 
     const summary = document.getElementById('exam-summary');
     summary.classList.remove('hidden');
@@ -2667,7 +2765,7 @@ video {
     });
     document.getElementById('btn-reset-progress').addEventListener('click', () => {
       if (confirm('确定清空所有做题记录与错题本吗？')) {
-        state.results = {}; state.bookmarks = {}; saveState();
+        state.results = {}; state.bookmarks = {}; saveState({ action: 'reset' });
         updateHeaderStats(); renderKpGrid();
         if (state.tab === 'practice') renderPractice();
       }
@@ -2737,6 +2835,16 @@ video {
   }
 
   init();
+  if (account) {
+    syncProgress(true);
+    window.addEventListener('online', () => syncProgress(true));
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) syncProgress(true);
+    });
+    setInterval(() => {
+      if (!document.hidden) syncProgress();
+    }, 5000);
+  }
   </script>
 </body>
 </html>
