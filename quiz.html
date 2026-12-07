@@ -1,0 +1,2742 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>操作系统期末复习全真题库与学习指南</title>
+  <style>
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*/
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  /* 1 */
+  border-width: 0;
+  /* 2 */
+  border-style: solid;
+  /* 2 */
+  border-color: #e5e7eb;
+  /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -moz-tab-size: 4;
+  /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4;
+  /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* 4 */
+  font-feature-settings: normal;
+  /* 5 */
+  font-variation-settings: normal;
+  /* 6 */
+  -webkit-tap-highlight-color: transparent;
+  /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0;
+  /* 1 */
+  line-height: inherit;
+  /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  /* 1 */
+  font-feature-settings: normal;
+  /* 2 */
+  font-variation-settings: normal;
+  /* 3 */
+  font-size: 1em;
+  /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-feature-settings: inherit;
+  /* 1 */
+  font-variation-settings: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  font-weight: inherit;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  letter-spacing: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  /* 1 */
+  vertical-align: middle;
+  /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+
+.sticky {
+  position: sticky;
+}
+
+.top-2 {
+  top: 0.5rem;
+}
+
+.z-10 {
+  z-index: 10;
+}
+
+.m-0 {
+  margin: 0px;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mt-0\.5 {
+  margin-top: 0.125rem;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+.mt-1\.5 {
+  margin-top: 0.375rem;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.block {
+  display: block;
+}
+
+.flex {
+  display: flex;
+}
+
+.table {
+  display: table;
+}
+
+.grid {
+  display: grid;
+}
+
+.hidden {
+  display: none;
+}
+
+.h-1\.5 {
+  height: 0.375rem;
+}
+
+.h-7 {
+  height: 1.75rem;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.max-h-52 {
+  max-height: 13rem;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.min-w-0 {
+  min-width: 0px;
+}
+
+.min-w-\[180px\] {
+  min-width: 180px;
+}
+
+.min-w-\[560px\] {
+  min-width: 560px;
+}
+
+.max-w-6xl {
+  max-width: 72rem;
+}
+
+.shrink-0 {
+  flex-shrink: 0;
+}
+
+.border-collapse {
+  border-collapse: collapse;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: 0.25rem;
+}
+
+.gap-1\.5 {
+  gap: 0.375rem;
+}
+
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.gap-2\.5 {
+  gap: 0.625rem;
+}
+
+.gap-3 {
+  gap: 0.75rem;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+
+.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}
+
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+
+.space-y-2\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.625rem * var(--tw-space-y-reverse));
+}
+
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}
+
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+
+.divide-y > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));
+}
+
+.divide-\[var\(--card-border\)\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--card-border);
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+.overflow-y-auto {
+  overflow-y: auto;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+
+.rounded {
+  border-radius: 0.25rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.border-b {
+  border-bottom-width: 1px;
+}
+
+.border-t {
+  border-top-width: 1px;
+}
+
+.border-\[var\(--border\)\] {
+  border-color: var(--border);
+}
+
+.border-\[var\(--card-border\)\] {
+  border-color: var(--card-border);
+}
+
+.border-\[var\(--error\)\] {
+  border-color: var(--error);
+}
+
+.border-\[var\(--success\)\] {
+  border-color: var(--success);
+}
+
+.bg-\[var\(--background\)\] {
+  background-color: var(--background);
+}
+
+.bg-\[var\(--card\)\] {
+  background-color: var(--card);
+}
+
+.bg-\[var\(--content\)\] {
+  background-color: var(--content);
+}
+
+.bg-\[var\(--error\)\] {
+  background-color: var(--error);
+}
+
+.bg-\[var\(--primary\)\] {
+  background-color: var(--primary);
+}
+
+.bg-\[var\(--secondary\)\] {
+  background-color: var(--secondary);
+}
+
+.bg-\[var\(--success\)\] {
+  background-color: var(--success);
+}
+
+.p-0 {
+  padding: 0px;
+}
+
+.p-1\.5 {
+  padding: 0.375rem;
+}
+
+.p-2\.5 {
+  padding: 0.625rem;
+}
+
+.p-3 {
+  padding: 0.75rem;
+}
+
+.p-3\.5 {
+  padding: 0.875rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.px-1 {
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+
+.px-1\.5 {
+  padding-left: 0.375rem;
+  padding-right: 0.375rem;
+}
+
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+
+.py-10 {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.pb-1 {
+  padding-bottom: 0.25rem;
+}
+
+.pb-2\.5 {
+  padding-bottom: 0.625rem;
+}
+
+.pt-1 {
+  padding-top: 0.25rem;
+}
+
+.pt-2 {
+  padding-top: 0.5rem;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-normal {
+  font-weight: 400;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.tabular-nums {
+  --tw-numeric-spacing: tabular-nums;
+  font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction);
+}
+
+.leading-relaxed {
+  line-height: 1.625;
+}
+
+.tracking-tight {
+  letter-spacing: -0.025em;
+}
+
+.text-\[var\(--code-foreground\)\] {
+  color: var(--code-foreground);
+}
+
+.text-\[var\(--error\)\] {
+  color: var(--error);
+}
+
+.text-\[var\(--foreground\)\] {
+  color: var(--foreground);
+}
+
+.text-\[var\(--muted-foreground\)\] {
+  color: var(--muted-foreground);
+}
+
+.text-\[var\(--primary\)\] {
+  color: var(--primary);
+}
+
+.text-\[var\(--primary-foreground\)\] {
+  color: var(--primary-foreground);
+}
+
+.text-\[var\(--secondary-foreground\)\] {
+  color: var(--secondary-foreground);
+}
+
+.text-\[var\(--success\)\] {
+  color: var(--success);
+}
+
+.text-\[var\(--warning\)\] {
+  color: var(--warning);
+}
+
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.accent-\[var\(--primary\)\] {
+  accent-color: var(--primary);
+}
+
+.ring-2 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+.ring-\[var\(--primary\)\] {
+  --tw-ring-color: var(--primary);
+}
+
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.hover\:border-\[var\(--primary\)\]:hover {
+  border-color: var(--primary);
+}
+
+.hover\:bg-\[var\(--secondary\)\]:hover {
+  background-color: var(--secondary);
+}
+
+.hover\:opacity-90:hover {
+  opacity: 0.9;
+}
+
+.disabled\:opacity-40:disabled {
+  opacity: 0.4;
+}
+
+@media (min-width: 640px) {
+  .sm\:col-span-2 {
+    grid-column: span 2 / span 2;
+  }
+
+  .sm\:block {
+    display: block;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .sm\:grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .sm\:p-4 {
+    padding: 1rem;
+  }
+
+  .sm\:p-5 {
+    padding: 1.25rem;
+  }
+
+  .sm\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .sm\:px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .sm\:py-6 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:flex-row {
+    flex-direction: row;
+  }
+
+  .md\:items-center {
+    align-items: center;
+  }
+
+  .md\:justify-between {
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+  </style>
+  <style>
+    :root {
+      --background: #edf4ff;
+      --foreground: #17243a;
+      --card: #ffffff;
+      --content: #f7faff;
+      --border: #bacbe1;
+      --card-border: #d1deee;
+      --muted-foreground: #4f6078;
+      --primary: #2453bf;
+      --primary-foreground: #ffffff;
+      --secondary: #dfeaff;
+      --secondary-foreground: #203e78;
+      --success: #167044;
+      --error: #b4232e;
+      --warning: #8a5200;
+      --code-foreground: #563a8a;
+    }
+  </style>
+  <style>
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .pill-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .opt-btn {
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+    .prose-pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div id="app" class="max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-4 min-w-0">
+    <!-- Top Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-lg sm:text-xl font-bold tracking-tight">操作系统期末复习与交互式测试</h1>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">196 题全收录</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            涵盖判断 (53)、填空 (42)、单选 (89)、简答 (8) 与 PDF 综合应用 (4)，支持知识点精讲、模拟器、刷题、模考与错题本
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <button id="btn-export-wrong" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)] transition">
+            错题专练 (<span id="hdr-wrong-count">0</span>)
+          </button>
+          <button id="btn-reset-progress" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] text-[var(--error)] hover:bg-[var(--secondary)] transition">
+            重置进度
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress Stats Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-[var(--card-border)]">
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-lg px-3 py-2">
+          <div class="text-xs text-[var(--muted-foreground)]">总刷题进度</div>
+          <div class="text-base font-bold tabular-nums mt-0.5"><span id="stat-done">0</span> <span class="text-xs font-normal text-[var(--muted-foreground)]">/ 196</span></div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-lg px-3 py-2">
+          <div class="text-xs text-[var(--muted-foreground)]">正确率</div>
+          <div class="text-base font-bold tabular-nums mt-0.5 text-[var(--success)]" id="stat-acc">--%</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-lg px-3 py-2">
+          <div class="text-xs text-[var(--muted-foreground)]">错题待巩固</div>
+          <div class="text-base font-bold tabular-nums mt-0.5 text-[var(--error)]" id="stat-wrong">0</div>
+        </div>
+        <div class="bg-[var(--content)] border border-[var(--card-border)] rounded-lg px-3 py-2">
+          <div class="text-xs text-[var(--muted-foreground)]">已收藏题目</div>
+          <div class="text-base font-bold tabular-nums mt-0.5 text-[var(--warning)]" id="stat-bm">0</div>
+        </div>
+      </div>
+
+      <!-- Main Tabs -->
+      <nav class="flex items-center gap-2 overflow-x-auto whitespace-nowrap pb-1" role="tablist">
+        <button class="tab-btn text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-tab="guide" aria-selected="true">
+          📚 知识精讲与模拟器
+        </button>
+        <button class="tab-btn text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-tab="practice" aria-selected="false">
+          ✍️ 分类刷题
+        </button>
+        <button class="tab-btn text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-tab="exam" aria-selected="false">
+          ⏱️ 全真模拟考试
+        </button>
+        <button class="tab-btn text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-tab="bank" aria-selected="false">
+          📖 全库速查 / 背题
+        </button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: STUDY GUIDE & SIMULATORS -->
+    <section id="panel-guide" class="space-y-4">
+      <!-- Knowledge Point Cards -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base font-bold">14 大考点知识图谱（点击可直接刷该考点题目）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">每个卡片显示该考点在题库中的题量与你的当前正确率</p>
+          </div>
+        </div>
+        <div id="kp-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- High-Yield Comparison & Formulas -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <h2 class="text-base font-bold">📐 必背公式与计算口诀</h2>
+          <div class="space-y-2 text-xs">
+            <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <div class="font-semibold">1. 高响应比优先 (HRRN)</div>
+              <div class="font-mono mt-1 text-[var(--code-foreground)]">R = (等待时间 + 要求服务时间) / 要求服务时间 = 1 + 等待时间 / 要求服务时间</div>
+              <div class="text-[var(--muted-foreground)] mt-1">等待相同选短作业；要求时间相同选等待久的。</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <div class="font-semibold">2. 并发防死锁最多进程数</div>
+              <div class="font-mono mt-1 text-[var(--code-foreground)]">n × (k - 1) + 1 ≤ m</div>
+              <div class="text-[var(--muted-foreground)] mt-1">例：5 台绘图仪，每进程需 2 台每次申请 1 台 → n×1+1 ≤ 5 → 最多 4 个进程。</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <div class="font-semibold">3. PV 信号量取值范围</div>
+              <div class="font-mono mt-1 text-[var(--code-foreground)]">初始 S = m，最多 N 个进程竞争 → 范围 [m - N, m]</div>
+              <div class="text-[var(--muted-foreground)] mt-1">P 操作先 S--，若 S &lt; 0 则阻塞；V 操作先 S++，若 S ≤ 0 则唤醒一个等待进程。</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <div class="font-semibold">4. 虚拟内存与文件块换算</div>
+              <div class="font-mono mt-1 text-[var(--code-foreground)]">1 GB = 1024 MB = 1024×1024 KB；页框数 = 物理内存 / 页面大小</div>
+              <div class="text-[var(--muted-foreground)] mt-1">例：32MB / 8KB = 4096 块；1.5GB / 8KB = 196,608 个数据块。</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <div class="font-semibold">5. SPOOLing 虚拟设备速度</div>
+              <div class="font-mono mt-1 text-[var(--code-foreground)]">每台虚拟设备平均速度 ≤ 物理设备速度 / N</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <h2 class="text-base font-bold">⚠️ 高频易错红黑榜（判断题/单选题必考陷阱）</h2>
+          <ul class="space-y-2 text-xs">
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 1：</span>资源分配图有环 <span class="font-semibold">≠ 一定死锁</span>。只有当每类资源仅有 <span class="font-semibold">1 个实例</span> 时，环路才与死锁等价。
+            </li>
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 2：</span>银行家算法要求存在<span class="font-semibold">安全序列（所有进程都能完成）</span>，而非“至少一个进程能得到全部资源”。
+            </li>
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 3：</span>虚拟存储器<span class="font-semibold">最本质/最重要的特征是虚拟性</span>，不是多次性。
+            </li>
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 4：</span>进程<span class="font-semibold">阻塞 → 运行</span>不可能直接发生，必须先经唤醒变为<span class="font-semibold">就绪态</span>。
+            </li>
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 5：</span>以 <code class="font-mono">/</code> 开头从<span class="font-semibold">根目录</span>出发的是绝对路径；从当前目录出发的是相对路径。
+            </li>
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 6：</span>分时系统的特征是同时性、独立性、<span class="font-semibold">及时性</span>、交互性，不含“实时性”。
+            </li>
+            <li class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+              <span class="font-semibold text-[var(--error)]">陷阱 7：</span>固定分区支持<span class="font-semibold">多道程序</span>（不是单道系统）；分页一维，分段二维；页是物理单位，段是逻辑单位。
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Comparison Table -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+        <h2 class="text-base font-bold">📊 核心概念对比表（分页 vs 分段 / 三级调度 / 死锁策略）</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs border-collapse min-w-[560px]">
+            <thead>
+              <tr class="bg-[var(--content)] border-b border-[var(--border)] text-left">
+                <th class="p-2.5 font-semibold">对比维度</th>
+                <th class="p-2.5 font-semibold">分页 (Paging)</th>
+                <th class="p-2.5 font-semibold">分段 (Segmentation)</th>
+                <th class="p-2.5 font-semibold">段页式</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--card-border)]">
+              <tr><td class="p-2.5 font-medium">单位性质</td><td class="p-2.5">信息的<strong>物理</strong>单位（固定等分）</td><td class="p-2.5">信息的<strong>逻辑</strong>单位（长度可变）</td><td class="p-2.5">先逻辑分段，段内再分页</td></tr>
+              <tr><td class="p-2.5 font-medium">地址空间</td><td class="p-2.5"><strong>一维</strong>（用户透明）</td><td class="p-2.5"><strong>二维</strong>（段号 + 段内偏移）</td><td class="p-2.5">二维（段号 + 页号 + 偏移）</td></tr>
+              <tr><td class="p-2.5 font-medium">碎片类型</td><td class="p-2.5">内部碎片（页内）</td><td class="p-2.5">外部碎片（段间）</td><td class="p-2.5">仅页内内部碎片</td></tr>
+              <tr><td class="p-2.5 font-medium">设计目的</td><td class="p-2.5">纯系统管理，提高内存利用率</td><td class="p-2.5">满足用户需要，便于共享保护</td><td class="p-2.5">兼顾共享保护与内存利用率</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Interactive Simulators -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <!-- Page Replacement Simulator -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-bold">🧮 页面置换算法模拟器（默认 PDF 第 1 题）</h2>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--content)] border border-[var(--card-border)]">FIFO / LRU / OPT</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+            <label class="sm:col-span-2 block">
+              <span class="text-[var(--muted-foreground)]">访问序列（逗号或空格分隔）</span>
+              <input id="sim-seq" type="text" value="7, 0, 1, 2, 0, 3, 0, 4" class="mt-1 w-full px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <div class="grid grid-cols-2 gap-2">
+              <label class="block">
+                <span class="text-[var(--muted-foreground)]">物理块数</span>
+                <input id="sim-frames" type="number" min="1" max="8" value="3" class="mt-1 w-full px-2 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] font-mono" />
+              </label>
+              <label class="block">
+                <span class="text-[var(--muted-foreground)]">算法</span>
+                <select id="sim-algo" class="mt-1 w-full px-2 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+                  <option value="FIFO">FIFO</option>
+                  <option value="LRU">LRU</option>
+                  <option value="OPT">OPT</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div id="sim-pr-result" class="text-xs space-y-2"></div>
+        </div>
+
+        <!-- SJF / HRRN Simulator -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-bold">⚙️ 进程/作业调度模拟器（默认 PDF 第 4 题）</h2>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--content)] border border-[var(--card-border)]">SJF / FCFS</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+            <label class="sm:col-span-2 block">
+              <span class="text-[var(--muted-foreground)]">任务运行时间（名称:时长，逗号分隔）</span>
+              <input id="sim-jobs" type="text" value="T1:7, T2:1, T3:4, T4:2, T5:3" class="mt-1 w-full px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="block">
+              <span class="text-[var(--muted-foreground)]">调度算法</span>
+              <select id="sim-sched-algo" class="mt-1 w-full px-2 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+                <option value="SJF">SJF（最短作业优先）</option>
+                <option value="FCFS">FCFS（先来先服务）</option>
+              </select>
+            </label>
+          </div>
+          <div id="sim-sched-result" class="text-xs space-y-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PRACTICE MODE -->
+    <section id="panel-practice" class="hidden space-y-4">
+      <!-- Filter Bar -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5" id="prac-type-pills">
+            <button class="pill-active text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)]" data-type="ALL">全部 (196)</button>
+            <button class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-type="TF">判断 (53)</button>
+            <button class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-type="FB">填空 (42)</button>
+            <button class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-type="MC">单选 (89)</button>
+            <button class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-type="SA">简答 (8)</button>
+            <button class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]" data-type="APP">综合应用 (4)</button>
+          </div>
+          <button id="btn-toggle-nav" class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)]">
+            题号网格
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+          <select id="prac-kp" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+            <option value="ALL">全部知识点</option>
+          </select>
+          <select id="prac-status" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+            <option value="ALL">全部状态</option>
+            <option value="UNANSWERED">仅看未做</option>
+            <option value="WRONG">仅看错题本</option>
+            <option value="BOOKMARK">仅看收藏</option>
+          </select>
+          <input id="prac-search" type="search" placeholder="搜索题干或解析关键词..." class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]" />
+        </div>
+
+        <!-- Question Grid Drawer -->
+        <div id="prac-nav-grid" class="hidden pt-2 border-t border-[var(--card-border)] max-h-52 overflow-y-auto">
+          <div id="prac-nav-cells" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
+
+      <!-- Active Question Card -->
+      <div id="prac-card" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6 space-y-4"></div>
+    </section>
+
+    <!-- TAB 3: MOCK EXAM -->
+    <section id="panel-exam" class="hidden space-y-4">
+      <div id="exam-setup" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6 space-y-4">
+        <div>
+          <h2 class="text-base font-bold">⏱️ 全真模拟考试组卷</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            随机抽取题库题目，交卷前隐藏答案与解析，交卷后自动评分、分知识点统计薄弱项并一键收录错题。
+          </p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs">
+          <label class="block bg-[var(--content)] p-2.5 rounded-lg border border-[var(--card-border)]">
+            <span class="text-[var(--muted-foreground)]">判断题 (每题1分)</span>
+            <input id="ex-cnt-tf" type="number" min="0" max="53" value="15" class="mt-1 w-full px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)] font-mono" />
+          </label>
+          <label class="block bg-[var(--content)] p-2.5 rounded-lg border border-[var(--card-border)]">
+            <span class="text-[var(--muted-foreground)]">填空题 (每题1分)</span>
+            <input id="ex-cnt-fb" type="number" min="0" max="42" value="10" class="mt-1 w-full px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)] font-mono" />
+          </label>
+          <label class="block bg-[var(--content)] p-2.5 rounded-lg border border-[var(--card-border)]">
+            <span class="text-[var(--muted-foreground)]">单选题 (每题2分)</span>
+            <input id="ex-cnt-mc" type="number" min="0" max="89" value="20" class="mt-1 w-full px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)] font-mono" />
+          </label>
+          <label class="block bg-[var(--content)] p-2.5 rounded-lg border border-[var(--card-border)]">
+            <span class="text-[var(--muted-foreground)]">简答题 (每题5分)</span>
+            <input id="ex-cnt-sa" type="number" min="0" max="8" value="2" class="mt-1 w-full px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)] font-mono" />
+          </label>
+          <label class="block bg-[var(--content)] p-2.5 rounded-lg border border-[var(--card-border)]">
+            <span class="text-[var(--muted-foreground)]">综合应用 (每题10分)</span>
+            <input id="ex-cnt-app" type="number" min="0" max="4" value="2" class="mt-1 w-full px-2 py-1 rounded bg-[var(--card)] border border-[var(--border)] font-mono" />
+          </label>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 text-xs">
+          <label class="flex items-center gap-1.5">
+            <span class="text-[var(--muted-foreground)]">考试时长：</span>
+            <select id="ex-duration" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <option value="0">不限时</option>
+              <option value="30">30 分钟</option>
+              <option value="60" selected>60 分钟</option>
+              <option value="90">90 分钟</option>
+            </select>
+          </label>
+          <button id="btn-start-exam" class="px-4 py-2 rounded-lg font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition">
+            开始模拟考试
+          </button>
+          <button id="btn-quick-sprint" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)] transition">
+            15题客观题速测（5判断+10单选）
+          </button>
+        </div>
+      </div>
+
+      <div id="exam-active" class="hidden space-y-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3 sticky top-2 z-10">
+          <div class="flex items-center gap-3 text-xs">
+            <span class="font-bold text-sm">模拟考场</span>
+            <span id="ex-timer" class="font-mono px-2.5 py-1 rounded bg-[var(--content)] border border-[var(--border)]">--:--</span>
+            <span id="ex-progress" class="text-[var(--muted-foreground)]">已作答 0 / 0</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btn-submit-exam" class="text-xs px-3.5 py-1.5 rounded-lg font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">交卷评分</button>
+            <button id="btn-quit-exam" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]">退出考场</button>
+          </div>
+        </div>
+        <div id="exam-summary" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3"></div>
+        <div id="exam-list" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: BANK BROWSER -->
+    <section id="panel-bank" class="hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <select id="bank-type" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <option value="ALL">全部题型 (196)</option>
+              <option value="TF">判断题 (53)</option>
+              <option value="FB">填空题 (42)</option>
+              <option value="MC">单选题 (89)</option>
+              <option value="SA">简答题 (8)</option>
+              <option value="APP">综合应用题 (4)</option>
+            </select>
+            <select id="bank-kp" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">
+              <option value="ALL">全部知识点</option>
+            </select>
+            <input id="bank-search" type="search" placeholder="搜索题目/答案/解析..." class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] min-w-[180px]" />
+          </div>
+          <label class="flex items-center gap-2 text-xs cursor-pointer select-none">
+            <input id="bank-show-ans" type="checkbox" checked class="accent-[var(--primary)]" />
+            <span>背题模式（直接显示答案与解析）</span>
+          </label>
+        </div>
+        <div id="bank-count" class="text-xs text-[var(--muted-foreground)]"></div>
+      </div>
+      <div id="bank-list" class="space-y-2.5"></div>
+    </section>
+  </div>
+
+  <script>
+  // ==================== FULL QUESTION BANK (196 QUESTIONS) ====================
+  const TF_DATA = [
+    {n:1,q:"对临界资源应采取互斥访问方式来实现共享（　）。",a:true,e:"临界资源一次只允许一个进程使用，因此必须通过互斥方式（如互斥锁、信号量P/V操作）实现共享。互斥是实现共享的前提，不是否定共享。",k:"进程同步与互斥"},
+    {n:2,q:"只有一个终端的计算机无法安装多用户操作系统（　）。",a:false,e:"多用户操作系统指允许多个用户同时使用同一台计算机，用户可通过多终端、远程登录或网络方式接入，与物理终端数量无关。单终端机器同样可以安装并运行多用户操作系统。",k:"操作系统引论"},
+    {n:3,q:"系统发生死锁时，其资源分配图中必然存在环路；因此，如果资源分配图中存在环路，则系统一定出现死锁（　）。",a:false,e:"前半句对、后半句错。资源分配图中存在环路只是死锁的必要条件，不是充分条件。只有当每类资源只有一个实例时，环路才与死锁等价；每类资源有多个实例时，有环路也未必死锁。",k:"死锁"},
+    {n:4,q:"在对付死锁的策略中，解除死锁通常都是和检测死锁配套使用的（　）。",a:true,e:"死锁检测负责发现死锁，解除（恢复）负责在检测到死锁后打破死锁，二者通常配套使用。常用的解除方法有剥夺资源、撤销进程等。",k:"死锁"},
+    {n:5,q:"原语是一种不可分割的操作（　）。",a:true,e:"原语由若干条机器指令构成，执行过程不可被中断，即具有原子性，常用于实现进程控制（创建、撤销、阻塞、唤醒、挂起、激活）等关键操作。",k:"进程控制"},
+    {n:6,q:"在文件系统支持下，用户不需要知道文件存放的物理地址（　）。",a:true,e:"文件系统通过按名存取、目录管理以及逻辑地址到物理地址的映射，把文件的物理组织细节对用户屏蔽，用户只需使用文件名即可访问文件。",k:"文件系统"},
+    {n:7,q:"批处理系统的主要优点是系统的吞吐量大、资源利用率高（　）。",a:true,e:"批处理系统以成批方式处理作业、减少人工干预，CPU 与外设并行工作，因而系统吞吐量大、资源利用率高；缺点是无交互性、周转时间长。",k:"操作系统引论"},
+    {n:8,q:"固定分区存储管理是针对单道系统的内存管理方案（　）。",a:false,e:"固定分区把内存预先划分为若干大小固定（可不等）的分区，每个分区装入一道作业，因此它支持多道程序，不是单道系统的方案。其主要缺点是存在内部碎片。",k:"内存管理"},
+    {n:9,q:"进程是程序的一次执行，因此两个同时存在的进程所对应的程序总是不同的（　）。",a:false,e:"进程是程序的一次执行，但同一个程序可以被多次执行而产生多个进程（如同时打开多个记事本），这些进程的程序相同而数据段、PCB 不同。",k:"进程基础"},
+    {n:10,q:"在虚拟存储方式下，程序员编制程序时不必考虑主存的容量，但系统的吞吐量在很大程度上依赖于主存储器的容量（　）。",a:true,e:"虚拟存储使程序无需一次性全部装入内存，编程时不必考虑主存容量；但实际主存容量越大，缺页率越低，系统吞吐量越高，因此吞吐量仍受主存容量制约。",k:"虚拟存储器"},
+    {n:11,q:"分段存储管理方式中的段是信息的逻辑单位（　）。",a:true,e:"段是按程序自身的逻辑关系划分的（如主程序段、子程序段、数据段），是信息的逻辑单位，段长由逻辑意义决定，可以不等长。",k:"分段与分页"},
+    {n:12,q:"分段系统分段的目的主要在于能更好地满足用户的需要（　）。",a:true,e:"分段便于按逻辑模块编程、实现信息共享与保护、动态链接和动态增长。分页的目的才是提高内存利用率、消除外部碎片。",k:"分段与分页"},
+    {n:13,q:"分段系统中用户程序的地址空间是二维的（　）。",a:true,e:"分段地址由「段号+段内偏移」构成，必须给出两个分量才能确定一个地址，故为二维地址空间；分页地址在用户看来是一维的。",k:"分段与分页"},
+    {n:14,q:"分页系统中的页是信息的物理单位（　）。",a:true,e:"页（页面）是为便于内存管理而把地址空间等分得到的块，其大小由系统固定，与程序逻辑无关，是信息的物理单位。",k:"分段与分页"},
+    {n:15,q:"分页仅仅只是系统管理上的需要，完全是系统的行为（　）。",a:true,e:"分页由系统按固定大小机械划分，用户程序不可见，目的是消除外部碎片、提高内存利用率，属于纯系统行为。",k:"分段与分页"},
+    {n:16,q:"分页的用户程序地址空间是一维的（　）。",a:true,e:"分页对用户透明，用户只用一维的逻辑地址（一个整数），由系统自动拆分为页号和页内偏移。",k:"分段与分页"},
+    {n:17,q:"虚拟存储器具有对换性特征，才使得虚拟存储器得以正常运行（　）。",a:true,e:"对换性允许作业在运行过程中换入换出，是虚拟存储器能够在有限内存上运行大作业、并支持多道程序并发的重要条件。",k:"虚拟存储器"},
+    {n:18,q:"虚拟存储器的多次性是相对于传统存储器的一次性而言的（　）。",a:true,e:"传统存储管理要求作业一次性全部装入内存，虚拟存储器允许作业分多次装入、按需调入，这就是多次性。",k:"虚拟存储器"},
+    {n:19,q:"多次性是虚拟存储器最重要的特征（　）。",a:false,e:"虚拟存储器有多次性、对换性、虚拟性三大特征，其中虚拟性（从逻辑上扩充内存容量，使用户看到的内存远大于实际内存）是最本质、最重要的特征。",k:"虚拟存储器"},
+    {n:20,q:"虚拟性是指能够从逻辑上扩充内存容量，使用户所看到的内存容量远大于实际内存容量（　）。",a:true,e:"这正是虚拟性（虚拟存储器的本质特征）的定义：物理内存小，逻辑地址空间可以很大，用户感觉到的容量远大于实际内存。",k:"虚拟存储器"},
+    {n:21,q:"虚拟存储器目前已经成为最广泛采用的存储器管理方式（　）。",a:true,e:"现代操作系统（Windows、Linux 等）普遍采用请求分页/请求分段式的虚拟存储管理，虚拟存储器已成为最广泛采用的内存管理方式。",k:"虚拟存储器"},
+    {n:22,q:"通常文件区是采用离散（不连续）的分配方式（　）。",a:true,e:"文件区存放的是长期驻留的文件，采用离散分配可提高外存利用率、减少碎片；对换区则采用连续分配以加快存取速度。",k:"虚拟存储器"},
+    {n:23,q:"通常对换区是采用连续分配方式（　）。",a:true,e:"对换区存放被换出的进程页面，访问频繁、要求速度快，故采用连续分配方式，以顺序读写提高换入换出效率。",k:"虚拟存储器"},
+    {n:24,q:"对换区的数据存取速度比文件区的高（　）。",a:true,e:"对换区采用连续分配，磁盘访问时可顺序读写、寻道少；文件区采用离散分配，需要多次寻道，因此对换区存取速度更高。",k:"虚拟存储器"},
+    {n:25,q:"由于 UNIX 系统允许页面共享，因此某进程所请求的页面有可能已被其他进程调入内存，此时也就无需再从对换区调入（　）。",a:true,e:"页面共享使多个进程可映射同一物理页框，若该页已在内存，请求进程只需修改页表即可直接使用，无需再启动磁盘 I/O 从对换区调入。",k:"虚拟存储器"},
+    {n:26,q:"系统拥有足够的对换区空间时，可以全部从对换区调入所需页面，以提高调入速度（　）。",a:true,e:"对换区连续分配、读写速度快；对换区空间充足时把页面预先放入对换区，缺页时直接从对换区调入，比从文件区调入更快。",k:"虚拟存储器"},
+    {n:27,q:"系统缺少足够的对换区空间时，凡是不会被修改的文件都直接从文件区调入（　）。",a:true,e:"不会被修改的页（如代码段）换出时不必写回，可直接丢弃，需要时再从文件区调入，从而节省宝贵的对换区空间。",k:"虚拟存储器"},
+    {n:28,q:"作业控制语言是供用户编写程序、实现某项计算任务的语言（　）。",a:false,e:"作业控制语言（JCL）用于书写作业说明书，描述作业的执行步骤、资源需求和作业控制意图，不是用来编写计算程序的程序设计语言。",k:"操作系统引论"},
+    {n:29,q:"操作系统采用多道程序设计技术来提高 CPU 和外设的利用率（　）。",a:true,e:"多道程序设计让多道程序交替占用 CPU，并在某道程序进行 I/O 时切换其他程序运行，使 CPU 与外设并行工作，从而提高二者利用率。",k:"操作系统引论"},
+    {n:30,q:"银行家算法是在保证至少有一个进程能得到所需的全部资源的前提下进行资源分配的（　）。",a:false,e:"银行家算法在每次试探性分配后都执行安全性检查，要求系统中存在一个安全序列（所有进程都能按某次序依次完成），而不是只保证「至少有一个进程」能拿到全部资源。",k:"死锁"},
+    {n:31,q:"作业的响应比为作业的计算时间与作业的等待时间之比（　）。",a:false,e:"响应比 R =（等待时间 + 要求服务时间）/ 要求服务时间，即 1 + 等待时间/要求服务时间。等待时间越长响应比越高，从而兼顾短作业与等待久的作业。",k:"处理机调度"},
+    {n:32,q:"文件目录的作用之一是解决了用户的文件名重名问题（　）。",a:true,e:"采用多级目录（树形目录）后，不同目录下的文件可以使用相同的文件名，由「路径名」唯一确定文件，从而解决重名问题并便于文件分类管理。",k:"文件系统"},
+    {n:33,q:"死锁是指两个或多个进程都处于互相等待状态而无法继续工作（　）。",a:true,e:"死锁的实质是一组进程各自持有部分资源又等待其他进程释放资源，形成循环等待，若无外力干预都无法向前推进。",k:"死锁"},
+    {n:34,q:"从当前目录开始设置的路径称为绝对路径，该路径必须以斜杠开始（　）。",a:false,e:"从根目录开始设置的路径才是绝对路径（以「/」开始）；从当前目录开始设置的路径是相对路径，不以「/」开始。",k:"文件系统"},
+    {n:35,q:"作业控制方式中的批处理方式又称为脱机控制方式（　）。",a:true,e:"批处理方式下用户事先用作业控制语言写好作业说明书，由系统脱机（无需用户干预）自动控制作业运行，故又称脱机控制方式；交互方式则称联机控制方式。",k:"操作系统引论"},
+    {n:36,q:"程序并发执行后，提高了系统的吞吐量和资源利用率（　）。",a:true,e:"并发执行使多道程序共享 CPU 与外设，减少相互等待，因而提高资源利用率与系统吞吐量，但会带来执行间断性和结果不可再现性。",k:"进程基础"},
+    {n:37,q:"在多道程序环境下，程序的执行属于并发执行，因此它们会失去封闭性，并具有间断性和运行结果不可再现性（　）。",a:true,e:"并发执行的程序共享资源、相互制约，因而失去封闭性（执行结果受外界影响）、出现走走停停的间断性、且结果不可再现——这正是引入进程的原因。",k:"进程基础"},
+    {n:38,q:"进程在运行过程中会经常发生状态的转换（　）。",a:true,e:"进程有就绪、运行、阻塞三种基本状态，会因调度、时间片用完、请求 I/O、I/O 完成等事件不断转换。",k:"进程基础"},
+    {n:39,q:"为了便于系统描述和管理进程，操作系统为每个进程专门定义了一个数据结构，叫 PCB（　）。",a:true,e:"进程控制块 PCB 记录了进程标识、状态、程序与数据地址、资源清单、优先级、现场信息等，是进程存在的唯一标志，也是系统感知进程的唯一途径。",k:"进程控制"},
+    {n:40,q:"当系统中出现引发进程挂起的事件时，操作系统会利用挂起原语将指定进程或处于阻塞状态的进程挂起（　）。",a:true,e:"挂起原语 suspend 可作用于指定进程、阻塞进程或就绪进程，将其换出到外存并置为静止状态；对应的激活原语为 active。",k:"进程控制"},
+    {n:41,q:"低级调度又称为短程调度或进程调度（　）。",a:true,e:"处理机调度分三级：高级调度（作业调度/长程调度/接纳调度）、中级调度（内存调度/中程调度）、低级调度（进程调度/短程调度），低级调度决定就绪队列中哪个进程获得 CPU。",k:"处理机调度"},
+    {n:42,q:"中级调度又称为内存调度（或对换调度）（　）。",a:true,e:"中级调度负责进程在内存与外存对换区之间的换入换出，实质是内存管理，故又称内存调度、中程调度。",k:"处理机调度"},
+    {n:43,q:"作业调度被称为接纳调度（　）。",a:true,e:"高级调度（作业调度）从外存后备队列中挑选作业调入内存并为它创建进程，相当于「接纳」新作业进入系统，故称接纳调度、长程调度。",k:"处理机调度"},
+    {n:44,q:"中级调度的主要目的是提高内存利用率和系统吞吐量（　）。",a:true,e:"中级调度把暂时不能运行的进程换出到外存、把已具备运行条件的进程换入内存，从而腾出内存给更多进程使用，提高内存利用率与系统吞吐量。",k:"处理机调度"},
+    {n:45,q:"作业调度的主要任务是按照一定的调度算法从外存的作业后备队列中选取某些作业调入内存，并为它们创建进程、分配资源（　）。",a:true,e:"这正是高级调度（作业调度）的职责：选择作业、分配资源、创建进程并放入就绪队列；作业执行完毕后还要做好善后（回收资源、输出结果）。",k:"处理机调度"},
+    {n:46,q:"抢占式调度方式允许调度程序根据某种原则暂停某个正在执行的进程，并将已分配给该进程的处理机重新分配给另一进程（　）。",a:true,e:"抢占式调度的原则包括优先级、短进程优先、时间片用完等；非抢占式则必须等进程主动放弃 CPU（结束或阻塞）才能切换。",k:"处理机调度"},
+    {n:47,q:"通常程序是不能参与并发执行的，否则程序的执行就失去了意义（封闭性、可再现性）（　）。",a:true,e:"程序是静态的指令集合，本身不能并发；并发执行的是进程。若让程序直接并发执行，会破坏其封闭性和可再现性，结果不可预期，因此需要引入进程概念加以控制。",k:"进程基础"},
+    {n:48,q:"处于就绪状态的进程，在调度程序选中之后即可获得处理机执行（　）。",a:true,e:"就绪态的进程已具备运行条件、只缺 CPU，一旦被进程调度程序选中就转入运行态。就绪→运行是调度引起的状态转换。",k:"进程基础"},
+    {n:49,q:"PCB 是操作系统中最重要的一种数据结构（　）。",a:true,e:"PCB 既是进程存在的唯一标志，又是系统进行进程调度、资源分配与现场恢复的依据；系统为每个进程建立一张 PCB，全部 PCB 组成进程表。",k:"进程控制"},
+    {n:50,q:"低级调度所调度的对象是进程（线程）（　）。",a:true,e:"低级调度即进程调度，从就绪队列中选一个进程（引入线程后调度的基本单位是线程）分配处理机。",k:"处理机调度"},
+    {n:51,q:"在分时系统中，只有采用抢占式调度方式，才有可能实现及时响应（　）。",a:true,e:"分时系统依靠时间片轮转让各用户轮流使用 CPU，时间片用完即强制切换，属于抢占式调度；若采用非抢占式，一个用户的长作业会长时间占用 CPU，其他用户无法及时响应。",k:"处理机调度"},
+    {n:52,q:"虚拟存储技术能够有效地改善内存的利用率（　）。",a:true,e:"虚拟存储按需调入、置换淘汰，使内存中不必装入作业的全部页面，空闲出来的空间可装入更多进程，从而显著提高内存利用率。",k:"虚拟存储器"},
+    {n:53,q:"虚拟存储技术可以增加系统的吞吐量（　）。",a:true,e:"虚拟存储提高了内存利用率，使内存能同时容纳更多进程，并发度提高、CPU 与外设的利用率上升，系统吞吐量随之增加；但若分配物理块过少引起抖动，吞吐量反而会下降。",k:"虚拟存储器"}
+  ];
+
+  const FB_DATA = [
+    {n:1,q:"用户接口可进一步分为________、________和________三种。",b:["联机用户接口","脱机用户接口","图形用户接口（GUI）"],e:"用户接口包括命令接口（联机、脱机）和程序接口/图形用户接口。",k:"操作系统引论"},
+    {n:2,q:"在划分模块时，必须充分注意模块的________问题；因为模块独立性越高，各模块之间交互就________，系统的结构就越清晰。衡量模块的独立性有以下两个标准：________和________。",b:["独立性","越少（越简单）","内聚性（内聚度）","耦合性（耦合度）"],e:"内聚性衡量模块内部各部分之间联系的紧密程度，越高越好；耦合性衡量模块之间相互联系与影响的程度，越低越好。高内聚、低耦合是模块划分的基本准则。",k:"操作系统结构"},
+    {n:3,q:"可把系统中的资源分为两类：一类是________，另一类是________。",b:["可抢占资源（可剥夺资源）","不可抢占资源（不可剥夺资源）"],e:"可抢占资源如 CPU、主存，可被系统强行收回；不可抢占资源如打印机、磁带机，只能由占用进程主动释放。死锁多与不可抢占资源有关。",k:"死锁"},
+    {n:4,q:"常采用解除死锁的两种方法是________和________。",b:["剥夺资源（资源剥夺法）","撤销进程"],e:"剥夺资源是从其他进程剥夺足够数量的资源分配给死锁进程；撤销进程是撤销一个或多个死锁进程直至打破循环等待。此外还可采用进程回退法。",k:"死锁"},
+    {n:5,q:"陷阱（trap）或者异常是一种由软件引起的________，或源于________。",b:["中断（内部中断/软中断）","用户程序的特定请求（如系统调用）"],e:"陷阱由执行指令引起（如除零、地址越界、系统调用），与硬件中断不同：它是同步的、与当前指令相关；而外部 I/O 中断是异步的。",k:"中断与系统调用"},
+    {n:6,q:"中断处理过程中的固定位置通常包括中断处理程序的________；中断处理程序开始执行并在执行完后，________会重新执行被中断的程序。",b:["入口地址","返回到断点（恢复现场后）"],e:"中断向量表中存放各类中断处理程序的入口地址；中断处理结束时执行中断返回指令，恢复被中断程序的现场并从断点处继续执行。",k:"中断与系统调用"},
+    {n:7,q:"在________和________之间引入缓冲，可有效地缓和 CPU 与 I/O 设备速度不匹配的矛盾，提高 CPU 的利用率，进而提高系统的________。",b:["CPU","I/O 设备","吞吐量"],e:"缓冲技术使 CPU 不必等待慢速外设，输入时先把数据读入缓冲区、输出时先写入缓冲区，实现 CPU 与外设并行工作。",k:"设备管理"},
+    {n:8,q:"文件管理应实现________、________、________等功能。",b:["文件存储空间的管理","目录管理","文件的读/写管理（以及文件共享与保护）"],e:"此外还包括按名存取（用户只需文件名即可访问）、提供文件操作接口等。文件系统是操作系统中负责管理和存取文件信息的软件机构。",k:"文件系统"},
+    {n:9,q:"如果没有进程需要执行、没有 I/O 设备需要服务、没有用户需要响应，操作系统就会静静地等待某个事件发生。该事件是由________或________引起的。",b:["中断","异常（陷入）"],e:"操作系统是中断驱动（事件驱动）的：无事件时执行空闲循环（idle），一旦发生中断或异常即转入相应的处理程序，这是 OS 作为「事件驱动系统」的基本特征。",k:"中断与系统调用"},
+    {n:10,q:"中断是硬件通过系统总线发送信号到________来触发的。当 CPU 被中断时，它会停止正在做的事情，并立即转到________再继续执行。",b:["CPU（中断控制器/处理器）","中断处理程序（中断服务程序）"],e:"CPU 响应中断前先保存现场（PSW 与 PC 等），然后根据中断向量转入对应的中断服务程序；处理完毕后再恢复现场返回。",k:"中断与系统调用"},
+    {n:11,q:"CPU 生成的地址通常称为________或________；在运行时进行地址变换的过程称为________。",b:["逻辑地址","相对地址（虚拟地址）","动态重定位（动态运行时重定位）"],e:"逻辑地址是程序编译后形成的相对地址；动态重定位在指令真正执行时才由硬件地址变换机构把逻辑地址转换为物理地址，便于程序在内存中移动。",k:"内存管理"},
+    {n:12,q:"在程序运行之前，先将各________及它们所需的________链接成一个完整的________。",b:["目标模块","库函数（系统库）","装入模块"],e:"这是静态链接方式；此外还有装入时动态链接和运行时动态链接，后者便于模块共享、节省内存并便于升级。",k:"内存管理"},
+    {n:13,q:"当内存空间不足时，系统可以使用一些特殊的技术，来保证能够在________的内存空间中运行________的进程；这些技术被称为内存________技术。",b:["较小（不足）","较大（远大于内存）","虚拟存储（内存扩充）"],e:"虚拟存储技术通过请求调入和置换功能，在逻辑上扩充内存容量，使大作业能在小内存中运行、并使内存能装入更多进程。",k:"虚拟存储器"},
+    {n:14,q:"虚拟存储器具有以下三个重要特征：________、________和________。",b:["多次性","对换性","虚拟性"],e:"多次性指作业分多次调入内存；对换性指作业运行时可换入换出；虚拟性指从逻辑上扩充内存容量，是三者中最本质的特征。",k:"虚拟存储器"},
+    {n:15,q:"在分页基础上建立的请求分页系统，是以________为单位进行________或________的。",b:["页（页面）","调入（换入）","调出（换出）"],e:"请求分页是最常用的虚拟存储实现方式，缺页时以页为单位从外存调入，内存紧张时以页为单位换出。在分段基础上建立的请求分段系统则以段为单位。",k:"虚拟存储器"},
+    {n:16,q:"在分段系统中，每个分段在逻辑上都相对________，因而易于实现信息保护。在地址变换机构中设置了________，用于存放段表的________和段表的________信息。",b:["独立","段表寄存器","始址（起始地址）","长度"],e:"段是逻辑单位，可按段设置存取权限（读/写/执行），便于共享与保护；段表寄存器中含段表始址与段表长度，用于越界检查与查表。",k:"分段与分页"},
+    {n:17,q:"动态运行时装入方式在把装入模块装入内存后，不会立即把装入模块中的相对地址变换为绝对地址，而是把地址转换推迟到程序真正执行时才进行，这种方式称为________。",b:["动态重定位（动态运行时重定位）"],e:"动态重定位依靠重定位寄存器（基址寄存器）在每条指令执行时完成地址变换，程序在内存中可整体移动，也便于实现虚拟存储。",k:"内存管理"},
+    {n:18,q:"在请求页式存储管理中，选择淘汰页的策略称为________策略，最常见的有________、________和________。",b:["页面置换（淘汰）","最佳置换 OPT","先进先出 FIFO","最近最久未使用 LRU"],e:"OPT 淘汰将来最长时间不再访问的页，无法实现，仅作评价基准；FIFO 实现简单但可能出现 Belady 异常；LRU 性能接近 OPT，但需要硬件支持。",k:"虚拟存储器"},
+    {n:19,q:"系统通过【 】和【 】文件操作来申请对文件的使用权。",b:["建立","打开（open）"],e:"建立（create）用于新建文件，打开（open）将文件属性调入内存并建立文件表项以获得使用权。",k:"文件系统"},
+    {n:20,q:"主存储器与外围设备之间的信息传送操作，称为【 】操作。",b:["输入/输出（I/O）"],e:"输入（Input）和输出（Output）统称 I/O 操作。",k:"设备管理"},
+    {n:21,q:"在响应比最高者优先的作业调度算法中，当各个作业等待时间相同时，【 】的作业将得到优先调度；当各个作业要求运行的时间相同时，【 】的作业得到优先调度。",b:["要求运行时间短（短作业）","等待时间长（长等待作业）"],e:"由 R = 1 + 等待时间/要求服务时间 可直接得出。",k:"处理机调度"},
+    {n:22,q:"进程的最基本特征是【 】。因为进程的实质是程序的一次执行过程，且该特征还表现在进程由【 】而产生、由【 】而执行、因【 】而消亡。",b:["动态性","创建","调度","撤销"],e:"动态性是进程最基本的特征，此外还有并发性、独立性、异步性和结构性。",k:"进程基础"},
+    {n:23,q:"从资源分配角度看，可把设备分为独占设备和共享设备。打印机属于【 】，而磁盘属于【 】。",b:["独占设备","共享设备"],e:"打印机一次只能供一个进程使用（独占）；磁盘可被多个进程宏观上同时共享访问。",k:"设备管理"},
+    {n:24,q:"从静态的观点来看，操作系统中的进程是由【 】、【 】和【 】三部分组成。",b:["程序段","数据段","进程控制块（PCB）"],e:"这三部分构成进程实体（进程映像），其中 PCB 是进程存在的唯一标志。",k:"进程基础"},
+    {n:25,q:"系统为了描述和控制进程的运行而为进程定义的一种数据结构是【 】，它是【 】的唯一标志。",b:["进程控制块（PCB）","进程存在"],e:"系统通过 PCB 感知和管理进程，进程创建时生成 PCB，撤销时回收 PCB。",k:"进程控制"},
+    {n:26,q:"处理机工作状态可分为【 】和【 】。",b:["核心态（管态/系统态）","用户态（目态）"],e:"核心态可执行特权指令与访问全部资源，用户态只能执行非特权指令。",k:"操作系统引论"},
+    {n:27,q:"响应比高者优先算法综合考虑【 】和【 】。",b:["等待时间","要求服务时间（运行时间）"],e:"兼顾短作业与等待时间较长的作业，避免长作业饥饿。",k:"处理机调度"},
+    {n:28,q:"现有两道作业，一道单纯计算15分钟，另一道计算2分钟、打印15分钟。在单道程序系统中，两道作业的执行总时间至少为【 】分钟；而在多道程序系统，这一时间至少为【 】分钟。",b:["32","17"],e:"单道执行需串行，15+2+15=32；多道执行时，先让作业2计算2分钟，然后作业2去打印15分钟，这期间CPU去执行作业1的15分钟计算，两者并行，总耗时为2+15=17分钟。",k:"处理机调度"},
+    {n:29,q:"UNIX系统中的进程实体称为【 】，它由正文段、【 】和【 】三部分组成。",b:["进程映像","用户数据段","系统数据段（PCB）"],e:"正文段存放可执行代码，用户数据段存放变量数据，系统数据段包含 PCB 等内核控制信息。",k:"进程基础"},
+    {n:30,q:"在分区存储管理中选择空闲区的策略称为放置策略，最常见的有【 】、【 】和【 】。",b:["首次适应算法","最佳适应算法","最坏适应算法"],e:"此外还有循环首次适应算法（邻近适应算法）。",k:"内存管理"},
+    {n:31,q:"进程间利用信箱进行通信时，操作系统必须提供两条基本的通信原语，即【 】原语和【 】原语。",b:["发送（send）","接收（receive）"],e:"通过 send(mailbox, msg) 和 receive(mailbox, msg) 实现进程间间接通信。",k:"进程同步与互斥"},
+    {n:32,q:"进程创建工作的主要完成的是创建进程控制块，并把它挂到【 】队列当中。",b:["就绪"],e:"新创建的进程具备运行条件但尚未获得 CPU，因此挂入就绪队列等待调度。",k:"进程控制"},
+    {n:33,q:"可变分区方式管理内存时，往往采用【 】方式来实现地址转换；可变分区管理可采用【 】技术把分散的主存空闲区集中起来。",b:["动态重定位","紧凑（或拼接/移动）"],e:"紧凑技术通过移动作业使分散的小空闲区合并成一个大空闲区，消除外部碎片。",k:"内存管理"},
+    {n:34,q:"计算机处于管态能够执行【 】指令。",b:["特权"],e:"特权指令只能在管态（核心态）下执行，用户态执行特权指令会触发非法指令异常。",k:"操作系统引论"},
+    {n:35,q:"在进程之间通信时，原进程可以直接或间接地将消息传送给目标进程，因此可将进程通信分为直接和间接两种通信方式。常见的直接消息传递系统和信箱通信，就是分别采用这种【 】和【 】的通信方式。",b:["直接通信方式","间接通信方式"],e:"直接通信直接指明接收方/发送方进程；间接通信以信箱（邮箱）为中间实体。",k:"进程同步与互斥"},
+    {n:36,q:"信箱通信属于【 】通信方式。通常把这种中间实体称为邮箱或信箱，每个邮箱都有一个唯一的【 】。消息在邮箱中可以安全地保存，只允许核准的目标用户随时【 】。",b:["间接","标识符（ID）","读取（或接收）"],e:"邮箱作为中间缓冲实体，解耦了发送方和接收方的直接同步依赖。",k:"进程同步与互斥"},
+    {n:37,q:"邮箱可由操作系统创建，也可由用户进程创建。据此可把邮箱分为以下三类：【 】、【 】和【 】。",b:["私用邮箱","公用邮箱","共享邮箱"],e:"私用邮箱由用户进程创建、仅自身接收；公用邮箱由 OS 创建、所有核准进程可用；共享邮箱由某进程创建并指定若干共享者。",k:"进程同步与互斥"},
+    {n:38,q:"为使程序能并发执行，系统需进行以下的一系列操作：【 】、【 】和【 】。",b:["为程序创建进程","分配资源","调度执行"],e:"多道程序并发执行以进程为基本单位，必须先创建进程、分配必要资源，再由调度程序分派 CPU。",k:"操作系统引论"},
+    {n:39,q:"处理机调度的三个层次：【 】、【 】和【 】。",b:["高级调度（作业调度）","中级调度（内存调度/对换调度）","低级调度（进程调度）"],e:"分别对应长程（接纳）、中程（对换）和短程（分派 CPU）调度。",k:"处理机调度"},
+    {n:40,q:"处理机调度算法的四个共同目标：【 】、【 】、【 】和【 】。",b:["资源利用率高（CPU利用率）","系统吞吐量大","周转时间短","响应时间快"],e:"不同类型系统侧重点不同，例如批处理侧重吞吐量和周转时间，分时侧重响应时间。",k:"处理机调度"},
+    {n:41,q:"线程的运行具有下述三种基本状态：【 】、【 】和【 】。",b:["就绪状态","运行状态","阻塞状态（等待状态）"],e:"与进程一样，线程具有就绪、运行、阻塞三种基本状态。",k:"进程基础"},
+    {n:42,q:"如果在系统中既不采取死锁预防措施，也未配有死锁避免算法，系统很可能会发生死锁。在这种情况下，系统应当提供两个算法：【 】和【 】。",b:["死锁检测算法","死锁解除算法"],e:"死锁检测算法用于检查是否已发生死锁，死锁解除算法用于将系统从死锁状态中恢复。",k:"死锁"}
+  ];
+
+  const MC_DATA = [
+    {n:1,q:"操作系统是（　）之间的接口。",o:["用户与计算机硬件","主机与外部设备","高级语言与机器语言","用户程序与编译程序"],a:0,e:"操作系统位于硬件之上、应用程序之下，一方面管理全部硬软件资源，另一方面向用户和程序提供方便、统一的接口，因而是用户（程序）与硬件之间的接口。",k:"操作系统引论"},
+    {n:2,q:"引入多道程序设计技术的主要目的是（　）。",o:["提高 CPU 和外部设备的利用率","减少用户程序的存储空间","缩短单个作业的执行时间","简化操作系统的实现"],a:0,e:"多道程序使 CPU 与外设并行工作、相互重叠，从而提高资源利用率与系统吞吐量。它并不能缩短单个作业的执行时间，反而可能延长其周转时间。",k:"操作系统引论"},
+    {n:3,q:"进程与程序的本质区别在于（　）。",o:["进程是动态的，程序是静态的","进程存放在内存中，程序存放在外存中","进程能并发执行，程序不能并发执行","进程由数据和代码组成，程序只由代码组成"],a:0,e:"程序是存放在介质上的静态指令集合，进程是程序的一次执行过程，具有动态性（有生命周期、状态变化）、并发性和独立性。B、C 只是表面现象或派生结论。",k:"进程基础"},
+    {n:4,q:"进程存在的唯一标志是（　）。",o:["进程控制块 PCB","程序段","数据段","进程的优先级"],a:0,e:"系统通过 PCB 感知进程的存在，PCB 记录了进程的全部控制信息；进程被撤销时 PCB 也随之撤销。程序段与数据段是进程的实体内容，但不是存在标志。",k:"进程控制"},
+    {n:5,q:"下列进程状态转换中，不可能发生的是（　）。",o:["就绪 → 运行","运行 → 就绪","运行 → 阻塞","阻塞 → 运行"],a:3,e:"阻塞态进程只有在等待的事件发生后先转入就绪态，再由调度程序选中才能运行。阻塞→运行跳过了就绪态，故不可能。",k:"进程基础"},
+    {n:6,q:"在分时系统中，最常用的进程调度算法是（　）。",o:["先来先服务","时间片轮转","短作业优先","高响应比优先"],a:1,e:"分时系统强调公平与及时响应，采用时间片轮转让每个用户轮流获得一个时间片的 CPU，保证交互性。FCFS、SJF 不适用于交互式分时环境。",k:"处理机调度"},
+    {n:7,q:"短作业优先（SJF）调度算法的主要缺点是（　）。",o:["平均周转时间较长","对长作业不利，可能产生饥饿现象","实现复杂，需要抢占","无法预测作业的运行时间"],a:1,e:"SJF 的平均周转时间最短，但若持续有短作业到达，长作业可能长期得不到调度（饥饿）。此外它需要预知作业运行时间，这也是实际应用的困难。",k:"处理机调度"},
+    {n:8,q:"作业的响应比等于（　）。",o:["要求服务时间 / 等待时间","等待时间 / 要求服务时间","（等待时间 + 要求服务时间）/ 要求服务时间","等待时间 /（等待时间 + 要求服务时间）"],a:2,e:"响应比 R = 1 + 等待时间/要求服务时间。等待时间越长 R 越大（照顾长作业），要求服务时间越短 R 越大（照顾短作业），故高响应比优先兼顾了两者。",k:"处理机调度"},
+    {n:9,q:"银行家算法属于（　）策略。",o:["死锁预防","死锁避免","死锁检测","死锁解除"],a:1,e:"银行家算法在每次资源分配前做安全性检查，只有在分配后系统仍处于安全状态时才真正分配，属于动态的死锁避免策略，而非静态的预防（破坏四个必要条件）。",k:"死锁"},
+    {n:10,q:"资源分配图中存在环路，则（　）。",o:["系统一定发生死锁","系统一定没有死锁","若每类资源只有一个实例，则一定死锁；否则不一定","环路与死锁没有任何关系"],a:2,e:"环路是死锁的必要条件。当每类资源仅有一个实例时，环路与死锁等价；每类资源有多个实例时，环路只是可能的死锁，需进一步化简判断。",k:"死锁"},
+    {n:11,q:"下列各项中，不属于产生死锁的四个必要条件的是（　）。",o:["互斥条件","请求和保持条件","不可剥夺条件","资源分配不均条件"],a:3,e:"死锁的四个必要条件是：互斥、请求并保持、不可剥夺、循环等待。「资源分配不均」不是四个必要条件之一，虽然资源不足是死锁产生的根本原因之一。",k:"死锁"},
+    {n:12,q:"在分页存储管理中，页表的作用是（　）。",o:["记录作业的分段信息","实现页号到物理块号的映射","记录内存的分配情况","存放进程的运行现场"],a:1,e:"页表是页号到内存物理块号的映射表，地址变换机构依据页表把逻辑地址的页号转换为物理块号，再拼上页内偏移得到物理地址。",k:"分段与分页"},
+    {n:13,q:"分页与分段的主要区别是（　）。",o:["页是信息的逻辑单位，段是信息的物理单位","页是信息的物理单位，段是信息的逻辑单位","两者大小都固定，只是名称不同","分页地址空间是二维的，分段地址空间是一维的"],a:1,e:"页由系统等分、与程序逻辑无关，是物理单位；段按程序逻辑划分、长度可变，是逻辑单位。分页地址空间一维、分段二维；分页有内部碎片、分段有外部碎片。",k:"分段与分页"},
+    {n:14,q:"下列页面置换算法中，可能出现 Belady 异常的是（　）。",o:["最佳置换算法 OPT","先进先出算法 FIFO","最近最久未使用算法 LRU","时钟算法 Clock"],a:1,e:"Belady 异常指分配的物理块增多而缺页率反而上升。FIFO 不具备堆栈类算法性质，会出现该异常；LRU、OPT 属于堆栈类算法，不会出现。",k:"虚拟存储器"},
+    {n:15,q:"虚拟存储器的最大容量取决于（　）。",o:["内存的实际容量","外存（对换区）的容量","计算机的地址结构（逻辑地址空间）","页表的大小"],a:2,e:"虚拟存储器的容量受两个因素制约：一是计算机的地址结构（逻辑地址位数决定理论上限），二是内存与外存容量之和。其上限由地址结构决定，实际可用容量还受内外存总和限制。",k:"虚拟存储器"},
+    {n:16,q:"在请求分页系统中，若分配给进程的物理块过少，可能出现（　）。",o:["抖动（颠簸）现象","死锁","内部碎片增多","地址越界"],a:0,e:"物理块过少导致刚换出的页很快又被访问，系统频繁进行页面换入换出，CPU 大部分时间用于调页，这就是抖动（颠簸）。解决方法是采用工作集模型并适当增加物理块。",k:"虚拟存储器"},
+    {n:17,q:"文件的物理结构不包括（　）。",o:["顺序结构（连续结构）","链接结构","索引结构","目录结构"],a:3,e:"文件的物理结构（外存组织方式）有连续（顺序）、链接、索引三种；目录结构属于文件目录的组织形式，不是文件的物理结构。",k:"文件系统"},
+    {n:18,q:"从根目录开始、以「/」开头的路径称为（　）。",o:["相对路径","绝对路径","当前路径","符号路径"],a:1,e:"绝对路径从根目录出发，用「/」开头，与当前目录无关；相对路径从当前目录出发。使用绝对路径总能唯一确定一个文件。",k:"文件系统"},
+    {n:19,q:"SPOOLing 技术（假脱机技术）的主要作用是（　）。",o:["提高独占设备的利用率，把独占设备改造为可共享设备","缩短进程的等待时间","减少内存碎片","加快 CPU 的执行速度"],a:0,e:"SPOOLing 利用磁盘上的输入井、输出井及相应进程，把打印机等独占设备虚拟成共享设备，使多个进程「同时」使用同一台设备，从而提高设备利用率、减少进程等待。",k:"设备管理"},
+    {n:20,q:"在 CPU 与 I/O 设备之间引入缓冲的主要目的是（　）。",o:["提高 CPU 主频","缓和 CPU 与 I/O 设备速度不匹配的矛盾，提高 CPU 利用率","扩大内存容量","减少中断次数到零"],a:1,e:"缓冲使 CPU 与外设可并行工作，减少相互等待；同时可减少中断频率、提高外设利用率，但不会消除中断，也不能扩大内存或提高主频。",k:"设备管理"},
+    {n:21,q:"用户程序请求操作系统服务是通过（　）实现的。",o:["一般的过程调用","系统调用（陷入指令/trap）","硬件中断","无条件转移指令"],a:1,e:"系统调用是程序接口，用户程序执行陷入（trap）指令主动进入核心态，由操作系统内核完成服务后返回用户态。它不是普通过程调用（会切换 CPU 状态），也不是由外部硬件中断触发。",k:"中断与系统调用"},
+    {n:22,q:"在采用多级反馈队列调度算法的系统中，一个进程（　）。",o:["只能在一个队列中排队","若在第 1 级队列未运行完，将被放入第 2 级队列末尾","优先级越高，时间片越长","一旦进入低优先级队列就再也不能回到高优先级队列"],a:1,e:"多级反馈队列按优先级设置多个队列，优先级越高时间片越短。进程在第 i 级队列未完成则降入第 i+1 级队列末尾。它兼顾了短作业优先与响应时间，是较通用的调度算法。",k:"处理机调度"},
+    {n:23,q:"在操作系统内核中，原语的特点是（　）。",o:["由多条指令组成且执行中不可被中断","只能由用户程序调用","执行速度比普通程序慢","只能在用户态执行"],a:0,e:"原语由若干条机器指令构成，执行过程具有原子性（不可分割、不被中断），运行在核心态，常用于进程控制、信号量操作等关键临界操作。",k:"进程控制"},
+    {n:24,q:"进程从运行态转为阻塞态的原因是（　）。",o:["时间片用完","被更高优先级的进程抢占","请求 I/O 或等待某事件发生","进程调度程序选中了它"],a:2,e:"运行→阻塞是进程自身执行中请求资源（如 I/O）或等待事件而主动放弃 CPU；时间片用完和被抢占是运行→就绪。",k:"进程基础"},
+    {n:25,q:"下列关于模块化设计的说法中，正确的是（　）。",o:["内聚性越低、耦合性越高，模块独立性越好","内聚性越高、耦合性越低，模块独立性越好","内聚性与耦合性都越高越好","两者与模块独立性无关"],a:1,e:"模块独立性由内聚性和耦合性共同衡量：内聚性越高（模块内部联系紧密）、耦合性越低（模块之间联系少），独立性越强，系统结构越清晰、越易维护。",k:"操作系统结构"},
+    {n:26,q:"下列各项中，不属于基本操作系统类型的是（　）。",o:["批处理系统","分时操作系统","实时操作系统","网络操作系统"],a:3,e:"基本操作系统类型按使用环境分为批处理、分时、实时三类。网络操作系统、分布式操作系统是在此基础上发展起来的类型，不属于「基本」类型。",k:"操作系统引论"},
+    {n:27,q:"下列各项中，不属于分时系统基本特征的是（　）。",o:["同时性（多路性）","独立性","实时性","交互性"],a:2,e:"分时系统的特征是同时性（多路性）、独立性、及时性和交互性。「实时性」是实时系统的特征，分时系统只要求「及时」响应，不要求严格的实时性。",k:"操作系统引论"},
+    {n:28,q:"处理器执行的指令分为两类，其中特权指令只允许（　）使用。",o:["操作员","一般用户","操作系统（核心态程序）","目标程序"],a:2,e:"特权指令（如启动 I/O、置中断屏蔽、修改页表基址等）只能在核心态（管态）由操作系统执行，用户程序执行特权指令会引发异常，从而保证系统安全。",k:"操作系统引论"},
+    {n:29,q:"当用户程序执行访管指令（陷入指令）时，中断装置将使中央处理器（　）。",o:["维持在目态工作","从目态转换到管态工作","维持在管态工作","从管态转换到目态工作"],a:1,e:"访管指令（trap）是用户程序请求操作系统服务的入口，执行时产生内部中断，CPU 由用户态（目态）陷入核心态（管态），由 OS 完成服务后再返回用户态。",k:"中断与系统调用"},
+    {n:30,q:"进程所请求的一次 I/O 操作结束后，该进程的状态将（　）。",o:["从运行态变为就绪态","从运行态变为等待态","从就绪态变为运行态","从等待态（阻塞态）变为就绪态"],a:3,e:"进程因等待 I/O 而进入阻塞态，I/O 完成后由中断处理程序将其唤醒，转入就绪态排队等待处理机，而不是直接运行。",k:"进程基础"},
+    {n:31,q:"采用动态重定位方式装入的作业，在执行中允许（　）将其移动。",o:["用户有条件地","用户无条件地","操作系统有条件地","操作系统无条件地"],a:3,e:"动态重定位由硬件地址变换机构在每条指令执行时完成地址转换，程序在内存中移动后只需修改重定位寄存器，因此操作系统可以随时（无条件地）移动作业，对用户完全透明。",k:"内存管理"},
+    {n:32,q:"在分页存储管理中，地址转换工作是由（　）完成的。",o:["硬件（地址变换机构）","地址转换程序","用户程序","装入程序"],a:0,e:"分页的地址变换由硬件（页表寄存器 + 地址变换机构）在指令执行时自动完成，无需软件介入，这样才能满足每次访存都要变换地址的效率要求。",k:"分段与分页"},
+    {n:33,q:"如果允许不同用户的文件具有相同的文件名，通常采用（　）来保证按名存取的安全。",o:["重名翻译机构","建立索引表","建立指针","多级目录结构"],a:3,e:"多级（树形）目录使不同目录下的文件可以使用相同文件名，用「路径名」唯一标识文件，既解决了重名问题，又便于分类管理与存取控制。",k:"文件系统"},
+    {n:34,q:"对记录式文件，操作系统为用户存取文件信息的最小单位是（　）。",o:["字符","数据项","记录","文件"],a:2,e:"记录式文件由若干记录组成，记录是用户存取信息的基本单位；记录又由数据项组成，数据项是文件中最小的数据单位。",k:"文件系统"},
+    {n:35,q:"为了提高设备分配的灵活性，用户申请设备时应指定（　）。",o:["设备类相对号（逻辑设备名）","设备类绝对号","相对号","绝对号"],a:0,e:"用户使用逻辑设备名（设备类 + 相对号）申请设备，由系统通过逻辑设备表映射到具体的物理设备，从而实现设备独立性、提高分配的灵活性。",k:"设备管理"},
+    {n:36,q:"CPU 输出数据的速度远高于打印机的打印速度，为解决这一矛盾可采用（　）。",o:["通道技术","缓冲技术","虚拟存储器技术","覆盖技术"],a:1,e:"缓冲技术在 CPU 与慢速外设之间设置缓冲区，CPU 把数据写入缓冲区后即可继续工作，由设备慢慢输出，从而缓和速度不匹配的矛盾。通道技术解决的是 I/O 并行与 CPU 干预过多的问题。",k:"设备管理"},
+    {n:37,q:"作业调度是从输入井中处于（　）状态的作业中选取作业调入内存运行。",o:["运行","收容（后备）","输入","就绪"],a:1,e:"作业进入系统后先存放在外存的后备队列（收容状态），作业调度按算法从中挑选作业调入内存、创建进程并放入就绪队列。",k:"处理机调度"},
+    {n:38,q:"一个作业进入内存后，该作业所属的进程初始时处于（　）状态。",o:["运行","等待（阻塞）","就绪","收容"],a:2,e:"作业被作业调度选中调入内存并创建进程后，进程已具备运行条件但尚未获得处理机，处于就绪态，等待进程调度选中。",k:"处理机调度"},
+    {n:39,q:"共享变量是指（　）的变量。",o:["只能被系统进程访问","只能被多个进程互斥访问","只能被用户进程访问","可被多个进程访问"],a:3,e:"共享变量是多个进程都能访问的变量，正因可被并发访问，才需要在临界区中互斥使用，否则会产生与时间有关的错误。",k:"进程同步与互斥"},
+    {n:40,q:"临界区是指并发进程中访问共享变量的（　）段。",o:["管理信息","信息存储","数据","程序（代码）"],a:3,e:"临界区是进程中访问临界资源（共享变量）的那段程序代码，而不是数据本身。进入临界区前须申请，退出后须释放，以保证互斥。",k:"进程同步与互斥"},
+    {n:41,q:"若系统中有 5 台绘图仪，有多个进程均需要使用 2 台，规定每个进程一次仅允许申请 1 台，则至多允许（　）个进程参与竞争而不会发生死锁。",o:["5","2","3","4"],a:3,e:"设最多 n 个进程，最坏情况每个进程各持有 1 台，共占 n 台；只要还剩 1 台可供某个进程申请到第 2 台并运行完毕释放，就不会死锁，即 n+1 ≤ 5，故 n ≤ 4。",k:"死锁"},
+    {n:42,q:"产生系统死锁的原因可能是（　）。",o:["进程释放资源","一个进程进入死循环","多个进程竞争资源且资源不足","多个进程竞争共享性设备"],a:2,e:"死锁的根本原因是资源有限且分配不当，多个进程竞争不足的资源并形成循环等待。单个进程死循环只是该进程自身不推进，不构成死锁。",k:"死锁"},
+    {n:43,q:"操作系统中有一组常称为「特殊系统调用」的程序，它不能被系统中断，在操作系统中称为（　）。",o:["初始化程序","原语","子程序","控制模块"],a:1,e:"原语由若干条机器指令组成，执行过程不可被中断（原子性），常用于进程控制、信号量操作等关键操作，是系统实现互斥与同步的基础。",k:"进程控制"},
+    {n:44,q:"通道对 CPU 的请求形式是（　）。",o:["自陷","中断","通道命令","访管指令"],a:1,e:"通道完成 I/O 操作后通过中断向 CPU 报告结果、请求处理；CPU 通过通道命令（通道程序）启动通道工作。两者方向相反，注意区分。",k:"设备管理"},
+    {n:45,q:"现代操作系统中引入了（　），从而使并发和共享成为可能。",o:["单道程序","线程","对象","多道程序"],a:3,e:"多道程序设计使多个程序同时驻留内存、交替执行，才使并发成为可能；并发又带来资源共享的需求，因此并发与共享成为操作系统最基本的特征。",k:"操作系统引论"},
+    {n:46,q:"常见的文件物理结构是（　）。",o:["顺序结构、线性结构和链接结构","线性结构、链接结构和索引结构","顺序结构、链接结构和索引结构","顺序结构、线性结构和索引结构"],a:2,e:"文件的物理结构（外存组织）有连续（顺序）、链接、索引三种。线性结构不是文件的物理结构名称。",k:"文件系统"},
+    {n:47,q:"特别文件是与（　）有关的文件。",o:["文本","图像","硬件设备","二进制数据"],a:2,e:"特别文件（设备文件）把 I/O 设备映射为文件，对设备的操作转换为对文件的读写，从而实现设备统一管理；它并不存放普通的用户数据。",k:"文件系统"},
+    {n:48,q:"设备的打开、关闭、读、写等操作是由（　）完成的。",o:["用户程序","编译程序","设备分配程序","设备驱动程序"],a:3,e:"设备驱动程序负责与具体硬件打交道，把抽象的读写请求转换为对设备控制器的具体命令，设备的打开、关闭、读、写都由它完成。",k:"设备管理"},
+    {n:49,q:"在请求分页系统中，LRU 算法是指（　）。",o:["最早进入内存的页先淘汰","近期最长时间以来没被访问的页先淘汰","近期被访问次数最少的页先淘汰","以后再也不用的页先淘汰"],a:1,e:"LRU（最近最久未使用）依据局部性原理，淘汰最长时间未被访问的页。A 是 FIFO，C 是 LFU，D 是 OPT 的思想。",k:"虚拟存储器"},
+    {n:50,q:"以下存储管理技术中，支持虚拟存储器的技术是（　）。",o:["动态分区法","可重定位分区法","请求分页技术","抖动技术"],a:2,e:"虚拟存储需要「请求调入 + 置换」功能，请求分页（请求分段）具备这一机制；动态分区、可重定位分区只是连续分配方式，抖动是虚拟存储使用不当的负面现象。",k:"虚拟存储器"},
+    {n:51,q:"既能体现段式管理的逻辑优点、又能体现页式管理的内存利用率优点的存储管理方式是（　）。",o:["请求分页管理","可变分区管理","虚拟页式管理","段页式管理"],a:3,e:"段页式管理先把用户程序按逻辑分段，再把每段分成大小固定的页，兼具分段便于共享保护、分页无外部碎片的优点。",k:"分段与分页"},
+    {n:52,q:"引入多道程序的目的在于（　）。",o:["充分利用 CPU，减少 CPU 等待时间","提高实时响应速度","有利于代码共享，减少主辅存信息交换量","充分利用存储器"],a:0,e:"多道程序让 CPU 在一道程序等待 I/O 时切换到另一道程序运行，减少 CPU 空转，提高 CPU 与外设的利用率；提高实时响应是实时系统的目标。",k:"操作系统引论"},
+    {n:53,q:"在分时系统中，时间片一定时，（　）响应时间越长。",o:["内存越多","用户数越多","后备队列越短","用户数越少"],a:1,e:"时间片固定时，用户数越多，一个用户要等待的轮转周期越长，响应时间越长。因此分时系统的用户数受响应时间要求的限制。",k:"处理机调度"},
+    {n:54,q:"在 UNIX 系统中，用户程序经过编译之后得到的可执行文件属于（　）。",o:["目录文件","普通文件","特殊文件","索引文件"],a:1,e:"UNIX 中文件分为普通文件（含源程序、目标文件、可执行文件、数据文件）、目录文件和特殊文件（设备文件）。可执行文件属于普通文件。",k:"文件系统"},
+    {n:55,q:"进程是系统进行资源分配和调度的基本单位，它由（　）组成。",o:["程序、数据和 PCB","程序、数据和标识符","程序、标识符和 PCB","数据、标识符和 PCB"],a:0,e:"进程实体由程序段、数据段和进程控制块 PCB 三部分组成，其中 PCB 是进程存在的唯一标志。",k:"进程基础"},
+    {n:56,q:"对信号量 S 的 P 操作中，使进程进入相应等待队列等待的条件是（　）。",o:["S > 0","S = 0","S < 0","S ≠ 0"],a:2,e:"P 操作先把 S 减 1，若 S < 0 则说明资源已用完，进程自我阻塞并进入该信号量的等待队列；V 操作把 S 加 1，若 S ≤ 0 则唤醒一个等待进程。",k:"进程同步与互斥"},
+    {n:57,q:"在一段时间内只允许一个进程访问的资源称为（　）。",o:["共享区","临界区","临界资源","共享资源"],a:2,e:"临界资源是一次仅允许一个进程使用的资源（如打印机、共享变量）；临界区是进程中访问临界资源的那段代码。注意两者的区别。",k:"进程同步与互斥"},
+    {n:58,q:"磁盘是可共享设备，每一时刻（　）进程与它交换信息。",o:["允许有两个","可以有任意多个","最多有一个","至少有一个"],a:2,e:"磁盘虽属共享设备，但同一时刻只能有一个进程驱动磁头读写，故「宏观上共享、微观上独占」，每一时刻最多一个进程与之交换信息。",k:"设备管理"},
+    {n:59,q:"动态重定位是在（　）完成的。",o:["作业执行前集中一次","作业执行过程中集中一次","作业执行过程中，由硬件地址变换机构逐条指令进行","作业执行过程中由用户程序完成"],a:2,e:"动态重定位把地址转换推迟到指令真正执行时，由硬件（重定位寄存器 + 地址变换机构）逐条完成，因此作业可在内存中移动，也是虚拟存储的基础。",k:"内存管理"},
+    {n:60,q:"在可变分区分配方案中，空闲区表按空闲区长度递增的顺序排列，这种组织方式适合于（　）算法。",o:["最坏适应","最先适应","循环首次适应","最佳适应"],a:3,e:"最佳适应算法每次选择能满足要求的最小空闲区，故空闲区按长度递增排列，从头查找第一个够用的分区即为最佳；缺点是产生大量难以利用的小碎片。",k:"内存管理"},
+    {n:61,q:"设备的独立性是指（　）。",o:["设备具有独立执行 I/O 的功能","用户程序使用的设备与实际使用的物理设备无关","能独立实现设备共享","设备驱动程序独立于具体使用的物理设备"],a:1,e:"设备独立性（设备无关性）指用户程序用逻辑设备名申请设备，由系统映射到具体物理设备，程序不依赖于硬件型号，便于设备更换与共享。",k:"设备管理"},
+    {n:62,q:"IBM 公司首次推出 IBM PC 个人计算机是在（　）。",o:["1980 年","1981 年","1982 年","1983 年"],a:1,e:"1981 年 IBM 推出 IBM PC，标志着个人计算机进入普及阶段，此后个人计算机操作系统迅速发展。",k:"操作系统引论"},
+    {n:63,q:"某物理设备所对应的虚拟设备数为 N，则每台虚拟设备的平均速度必然等于或低于物理设备速度的（　）。",o:["1/N","1/(N+1)","1/(N−1)","1/(N−2)"],a:0,e:"一台物理设备虚拟成 N 台后，总服务能力不变而被 N 个用户分享，故每台虚拟设备的平均速度至多为原设备的 1/N。这正是 SPOOLing 用时间换取设备共享的代价。",k:"设备管理"},
+    {n:64,q:"受资源等因素的限制，进程的执行通常不可能一气呵成，而是以（　）的方式执行。",o:["连续执行","并发执行","全力运行","走走停停（间断执行）"],a:3,e:"进程因等待资源、I/O 完成或处理机调度而不断暂停、恢复，呈现「走走停停」的间断性，这是进程并发执行的基本特征之一。",k:"进程基础"},
+    {n:65,q:"时分复用技术能提高资源利用率的根本原因在于，它使设备在为某一用户服务的（　）转为其他用户服务。",o:["忙碌时间","空闲时间","等待时间","处理机计算时间"],a:1,e:"设备为一个用户服务时存在空闲（如 CPU 等待 I/O 的时间），时分复用把这些空闲时间片分给其他用户使用，从而把设备空闲时间转化为有效服务时间，提高利用率。",k:"设备管理"},
+    {n:66,q:"进程是由一组（　）等组成的、能独立运行的活动实体，下列不属于其组成部分的是。",o:["机器指令","数据","堆栈","装入程序"],a:3,e:"进程实体由程序（机器指令）、数据和进程控制块等运行所需信息组成，装入程序属于系统装入工具，不是进程的组成部分。",k:"进程基础"},
+    {n:67,q:"在多道程序环境下，为使作业能并发执行，必须为每道作业创建一个或几个（　），并为之分配必要的资源。",o:["线程","进程","作业","程序"],a:1,e:"作业调入内存后必须为其创建进程（进程是资源分配和调度的基本单位），分配资源后才能参与并发执行；线程是进程内的调度单位，不能脱离进程单独分配资源。",k:"进程基础"},
+    {n:68,q:"虚拟技术通过空分复用或（　）技术，将一条物理信道分为若干逻辑信道。",o:["F 复用（频分复用）","时分复用","CPU 复用","信道复用"],a:1,e:"虚拟技术有两类实现：空分复用（把一个物理存储空间分为多个逻辑空间）和时分复用（把一条物理信道按时间片分给多个用户），故此处为时分复用。",k:"操作系统引论"},
+    {n:69,q:"进程以（　）的速度向前推进，此即进程的异步性。",o:["可预知","不可预知","可参与","可调控"],a:1,e:"异步性指进程以各自独立、不可预知的速度向前推进，何时获得 CPU、何时被阻塞都由调度和事件决定，因此运行结果可能不唯一。",k:"进程基础"},
+    {n:70,q:"为减少处理器中断处理的时间、提高程序执行的并发性，内核在对中断进行（　）后，便转入相关进程，由这些进程继续后续的处理工作。",o:["无线处理","有限处理","持续处理","完全处理"],a:1,e:"内核只做最紧迫的有限处理（保存现场、响应设备等），其余工作交给内核进程或服务进程完成，从而缩短关中断时间、提高并发性。",k:"中断与系统调用"},
+    {n:71,q:"（　）是指某进程在获得这类资源后，这类资源还可再被其他进程抢占。",o:["不可中断资源","不可抢占资源","可中断资源","可抢占资源"],a:3,e:"可抢占（可剥夺）资源如 CPU、主存，可被系统或更高优先级进程强行收回；不可抢占资源如打印机，只能由占用进程主动释放。",k:"死锁"},
+    {n:72,q:"（　）是指一旦系统把这类资源分配给某进程，就不能再强行收回。",o:["确定性资源","系统资源","可抢占资源","不可抢占资源"],a:3,e:"不可抢占（不可剥夺）资源只能等进程用完自行释放，是引发死锁的主要资源类型，破坏「不可剥夺条件」即可预防死锁。",k:"死锁"},
+    {n:73,q:"（　）的起因通常源于多个进程对资源的争夺。",o:["开环","调度","闭环","死锁"],a:3,e:"死锁的根本原因是资源有限且分配不当，多个进程竞争不足的资源并相互等待，形成循环等待而都无法推进。",k:"死锁"},
+    {n:74,q:"（　）是指当检测到系统中已发生死锁时，采取相应措施将进程从死锁状态中解脱出来。",o:["预防死锁","避免死锁","检测死锁","解除死锁"],a:3,e:"死锁解除（恢复）在检测到死锁后采取剥夺资源、撤销进程、进程回退等措施打破循环等待，通常与死锁检测配套使用。",k:"死锁"},
+    {n:75,q:"（　）信号量机制的基本思想是：将进程在整个运行过程中需要的所有资源一次性全部分配给进程，待进程用完后一起释放。",o:["信号量集","记录型","整型","AND 型"],a:3,e:"AND 型信号量要求进程所需的所有资源一次性同时分配（要么全给、要么一个不给），从而破坏「请求和保持条件」，预防死锁。",k:"进程同步与互斥"},
+    {n:76,q:"关于操作系统开放性的内涵，下列表述最贴切的是（　）。",o:["能遵循标准规范，使软硬件彼此兼容","能优化设计，使应用程序之间兼容","允许接入其他类型的操作系统","进程间能够同步通信"],a:0,e:"开放性指系统遵循国际标准与规范（如 POSIX），使不同厂商的硬件、软件可以互相兼容、方便移植与互连，而不是指能接入别的操作系统。",k:"操作系统引论"},
+    {n:77,q:"一个计算机系统中通常含有多种软硬件资源，下列不属于这些资源的是（　）。",o:["处理机","存储器","I/O 设备","单片机"],a:3,e:"操作系统管理的四大类资源是处理机、存储器、I/O 设备和文件（信息），单片机是一类嵌入式芯片，不是被管理的资源类别。",k:"操作系统引论"},
+    {n:78,q:"IBM 公司生产第一台采用小规模集成电路的计算机 IBM 360 是在（　）。",o:["20 世纪 50 年代初期","20 世纪 50 年代中期","20 世纪 60 年代中期","20 世纪 70 年代初期"],a:2,e:"IBM 360 于 1964 年推出，属 20 世纪 60 年代中期，首次采用小规模集成电路并提出了「系列机」「兼容性」等概念。",k:"操作系统引论"},
+    {n:79,q:"关于实时系统，下列说法不够贴切的是（　）。",o:["能及时响应外部事件的请求","具有绝对的鲁棒性","在规定时间内完成对该事件的处理","控制所有实时任务，协调一致地运行"],a:1,e:"实时系统强调及时响应与在截止时间内完成处理，可靠性要求高，但不存在「绝对的鲁棒性」这种说法，任何系统都无法保证绝对不出故障。",k:"操作系统引论"},
+    {n:80,q:"实时系统的类型有（　）。",o:["工业（过程）控制系统","数据存储系统","大屏显示系统","代码管理系统"],a:0,e:"实时系统按用途分为实时过程控制（工业控制、军事控制等）、实时信息处理（订票、查询）和实时任务处理等，工业控制系统是典型代表。",k:"操作系统引论"},
+    {n:81,q:"分布式操作系统除涵盖单处理机操作系统的主要功能外，还应包括通信管理功能、资源管理功能以及（　）。",o:["进程管理功能","信息管理功能","堆栈管理功能","装入管理功能"],a:1,e:"分布式操作系统在单机功能之外，还要提供通信管理、全局资源管理和信息（数据）管理功能，以实现任务的分布处理与资源共享。",k:"操作系统引论"},
+    {n:82,q:"（　）系统中的程序能并发执行，才使操作系统能有效地提高系统中资源的利用率。",o:["并发","协调","自动","通讯"],a:0,e:"并发执行使多道程序交替占用 CPU 并共享外设，减少相互等待，是提高资源利用率与吞吐量的根本手段。",k:"操作系统引论"},
+    {n:83,q:"（　）和共享是多用户操作系统的两个最基本的特征。",o:["多态","并发","虚拟","抢占"],a:1,e:"并发与共享是操作系统最基本的两个特征，二者互为存在条件：没有并发就无需共享，没有共享并发也无法实现。",k:"操作系统引论"},
+    {n:84,q:"设有 3 个进程共享一个资源，每次只允许一个进程使用该资源，用 PV 操作管理时信号量 S 的可能取值是（　）。",o:["0、-1、-2、-3","1、0、-1、-2","2、1、0、-1","3、2、1、0"],a:1,e:"互斥信号量初值为 1，每执行一次 P 操作减 1：无进程进入时为 1，一个进程在临界区时为 0，其余进程阻塞时依次为 -1、-2，故取值范围是 1、0、-1、-2。",k:"进程同步与互斥"},
+    {n:85,q:"优先级高的进程可以抢占优先级（　）的进程的 CPU。",o:["随机","规律","不确定","低"],a:3,e:"在抢占式优先级调度中，高优先级进程就绪时可剥夺低优先级进程的处理机，这是「优先级原则」抢占的体现。",k:"处理机调度"},
+    {n:86,q:"不可抢占资源是指系统把这类资源分配给进程后，须等进程用完后（　）。",o:["驻留","等待","保留","自行释放"],a:3,e:"不可抢占资源不能被强行收回，只能由占用进程使用完毕后主动释放，因此容易因相互等待而形成死锁。",k:"死锁"},
+    {n:87,q:"对（　）进行争夺时也会引起死锁。",o:["可开放资源","非独占资源","不可消耗资源","可消耗资源"],a:2,e:"死锁主要因竞争不可剥夺的、不可消耗的（可重复使用的）资源而引起，如打印机、磁带机；可消耗资源（如信号、消息）被消耗后即消失，一般不引起此类死锁。",k:"死锁"},
+    {n:88,q:"解除死锁通常采用的措施是撤销一些进程，回收它们的资源分配给（　）。",o:["进程","线程","资源充沛的进程","处于阻塞态的进程"],a:0,e:"撤销进程后回收其占有的资源，再把资源分配给仍处于死锁状态、无法推进的进程，使其得以继续运行，从而打破循环等待。",k:"死锁"},
+    {n:89,q:"（　）只要有一个资源未能分配给进程，其他所有可能分配的资源也都不分配给它。",o:["记录型信号量","整型信号量","信号量集","AND 型信号量"],a:3,e:"AND 型信号量采用「原子分配」：进程申请的全部资源要么一次全部满足，要么一个也不分配，避免进程持有部分资源又等待其余资源。",k:"进程同步与互斥"}
+  ];
+
+  const SA_DATA = [
+    {
+      n:1,
+      q:"什么是死锁？请简述死锁产生的必要条件。",
+      a:"【结论】死锁是指多个进程在运行过程中因争夺资源而造成的一种互相等待的僵局，若无外力干预，这些进程都将无法向前推进。\n【四个必要条件】\n1. 互斥条件：资源一次只能被一个进程占有使用。\n2. 请求和保持条件：进程已保持至少一个资源，又请求新资源且不释放已有资源。\n3. 不可剥夺（不可抢占）条件：进程已获得的资源在未使用完之前，不能被其他进程强行剥夺。\n4. 循环等待（环路等待）条件：存在进程-资源的循环等待链，链中每个进程都在等待下一个进程所持有的资源。",
+      e:"答题要点：先下定义（互相等待、无外力无法推进），再分点列出四个必要条件并作一句话解释。",
+      k:"死锁"
+    },
+    {
+      n:2,
+      q:"什么是虚拟存储器？它有什么作用？",
+      a:"【结论】虚拟存储器是指具有请求调入功能和置换功能，能从逻辑上对内存容量加以扩充的一种存储器系统（具有多次性、对换性、虚拟性三大特征）。\n【主要作用】\n1. 逻辑上扩充内存容量，使大作业能在较小的物理内存中运行，程序员编程时无需考虑物理主存容量。\n2. 提高内存利用率：程序只需装入当前需要执行的页面，节省的内存可容纳更多进程。\n3. 提高系统并发度与吞吐量。",
+      e:"答题要点：突出「请求调入 + 置换」「逻辑扩充内存」「提高内存利用率与系统吞吐量」。",
+      k:"虚拟存储器"
+    },
+    {
+      n:3,
+      q:"什么是进程调度？进程调度的目的是什么？",
+      a:"【结论】进程调度（又称低级调度或短程调度）是指按照一定的调度算法，从就绪队列中选取一个进程（或线程），将处理机（CPU）分配给它执行。\n【主要目的】\n1. 提高处理机及系统资源利用率，减少 CPU 空闲。\n2. 提高系统吞吐量（单位时间完成的任务数）。\n3. 缩短作业周转时间、加快分时系统响应速度、满足实时截止时间。\n4. 保证调度的公平性，避免进程饥饿。",
+      e:"答题要点：点明其别称（低级调度/短程调度）及调度对象（就绪队列→CPU），目的围绕「利用率、吞吐量、周转与响应时间、公平性」。",
+      k:"处理机调度"
+    },
+    {
+      n:4,
+      q:"文件系统的主要功能有哪些？",
+      a:"【结论】文件系统是操作系统中负责管理和存取文件信息的软件机构，向用户提供「按名存取」服务，屏蔽外存物理细节。\n【主要功能】\n1. 文件存储空间管理：外存空间的分配与回收（如空闲表、位示图、成组链接法）。\n2. 目录管理：建立和维护多级目录结构，实现按名存取，解决文件名重名问题。\n3. 文件读/写管理：完成逻辑地址到物理地址的映射，提供建立、打开、读、写、关闭等操作。\n4. 文件共享与保护：控制存取权限（读/写/执行），提供保密、备份与恢复机制。",
+      e:"答题要点：存储空间管理、目录管理、读写与按名存取管理、共享与保护四大核心模块。",
+      k:"文件系统"
+    },
+    {
+      n:5,
+      q:"什么是分页和分段，试比较分页存储管理与分段存储管理的区别。",
+      a:"【概念】\n- 分页：把逻辑地址空间等分为固定大小的页，内存等分为同样大小的物理块，通过页表实现映射。\n- 分段：按程序逻辑模块划分为若干长度可变的段，通过段表实现映射。\n【主要区别】\n1. 信息单位：页是信息的物理单位（系统行为）；段是信息的逻辑单位（满足用户需要）。\n2. 长度固定性：页大小固定由系统决定；段长不固定，由逻辑意义决定。\n3. 地址空间：分页是一维的（对用户透明）；分段是二维的（段号+段内偏移）。\n4. 碎片与共享保护：分页存在页内内部碎片；分段存在外部碎片，但易于实现信息共享、保护和动态增长。",
+      e:"答题要点：概念清楚 + 四个经典对比维度（单位性质、大小固定性、一维/二维、碎片与共享保护）。",
+      k:"分段与分页"
+    },
+    {
+      n:6,
+      q:"物理设备与逻辑设备有什么区别和联系？",
+      a:"（1）物理设备是实际存在的硬件设备，如打印机、磁盘、键盘，通过物理设备名（如 /dev/lp0）标识。\n（2）逻辑设备是对物理设备的抽象，是用户程序使用设备时看到的设备名（如 /dev/printer），由逻辑设备表 LUT 映射到物理设备。\n（3）联系：逻辑设备是物理设备在软件层的抽象与映射，一个逻辑设备可对应多个物理设备，一个物理设备也可被抽象为多个逻辑设备。\n（4）作用：引入逻辑设备可提高设备管理的灵活性，实现设备独立性（设备无关性），使程序不依赖于具体硬件，便于设备更换与共享。",
+      e:"设备独立性是设备管理的重要目标；逻辑设备表 LUT 完成逻辑设备名到物理设备名及驱动程序入口的转换。",
+      k:"设备管理"
+    },
+    {
+      n:7,
+      q:"什么是操作系统？它可分为哪几种基本类型？",
+      a:"【结论】操作系统（OS）是控制和管理计算机系统内各种硬件和软件资源、合理组织工作流程、为用户和程序提供接口的系统软件，是用户与计算机硬件之间的接口。\n【三种基本类型】\n1. 批处理操作系统（单道/多道）：成批处理作业，吞吐量大、资源利用率高，无交互性。\n2. 分时操作系统：时间片轮转，具有同时性、独立性、及时性和交互性。\n3. 实时操作系统：能及时响应外部事件并在规定截止时间内完成处理，可靠性高。\n（拓展类型：网络操作系统、分布式操作系统、嵌入式操作系统等）",
+      e:"答题要点：定义（管资源 + 提供用户与硬件接口）+ 三大基本类型（批处理、分时、实时）。",
+      k:"操作系统引论"
+    },
+    {
+      n:8,
+      q:"简述常用 Linux 命令及其作用。",
+      a:"（1）目录导航：ls（列出目录内容）；cd（切换当前目录）；pwd（显示当前工作目录绝对路径）。\n（2）文件目录操作：mkdir（创建目录）；rm（删除文件或目录）；mv（移动或重命名）；cp（复制）；touch（创建空文件或更新时间戳）。\n（3）查看与检索：cat（查看文件内容）；grep（按模式搜索文本）；find（按条件查找文件）。\n（4）权限、打包与进程：chmod（修改文件权限）；tar（打包与解包归档）；ps（查看进程状态）；kill（终止进程）。",
+      e:"按「文件与目录、查看与查找、权限与归档、进程管理」分类列举更容易得分。",
+      k:"操作系统实验"
+    }
+  ];
+
+  const APP_DATA = [
+    {
+      n:1,
+      q:"【PDF 综合题 1】虚拟内存分页与页面置换：\n（1）某嵌入式系统物理内存总大小为 32MB，页面大小为 8KB。现有需调入内存的进程共包含 200 个页面。计算该进程在不发生页面置换的情况下，最多可以有多少个页面同时常驻在内存中？\n（2）假设采用先进先出（FIFO）页面置换算法，页面访问序列为：7, 0, 1, 2, 0, 3, 0, 4。若物理内存最多容纳 3 个页面，计算共发生了多少次页面置换，并展示每一步内存状态变化过程。",
+      a:"（1）物理内存总页框数 = 32MB / 8KB = (32 × 1024 KB) / 8KB = 4096 个。\n因为进程共有 200 个页面，200 ≤ 4096，所以不发生置换时，最多可以有 200 个页面同时常驻内存中。\n\n（2）FIFO（3 个物理块）访问序列：7, 0, 1, 2, 0, 3, 0, 4\n- 访问 7：[7]（缺页装入，不置换）\n- 访问 0：[7, 0]（缺页装入，不置换）\n- 访问 1：[7, 0, 1]（缺页装入，不置换）\n- 访问 2：[0, 1, 2]（缺页，第 1 次置换，淘汰 7）\n- 访问 0：[0, 1, 2]（命中！）\n- 访问 3：[1, 2, 3]（缺页，第 2 次置换，淘汰 0）\n- 访问 0：[2, 3, 0]（缺页，第 3 次置换，淘汰 1）\n- 访问 4：[3, 0, 4]（缺页，第 4 次置换，淘汰 2）\n结论：共发生页面置换 4 次（总缺页 7 次，缺页率 7/8 = 87.5%）。",
+      e:"注意区分「页面置换次数（4次）」与「缺页次数（7次，含前3次冷启动空块调入）」，答题时两者均写上最稳妥！可在「知识精讲」页的模拟器验证。",
+      k:"虚拟存储器"
+    },
+    {
+      n:2,
+      q:"【PDF 综合题 2】文件管理与进程同步：\n（1）文件系统采用多级索引结构（inode），文件块大小为 8KB，现有一个 1.5GB 的大文件，计算该文件大致需要多少个数据块来存储其内容？（5分）\n（2）在生产者-消费者模型中，数据采集进程（Producer）和数据处理进程（Consumer）使用两个信号量 empty（初始值为 1）和 full（初始值为 0）实现同步，请说明两个进程如何配合完成数据的安全传递与同步控制。（8分）",
+      a:"（1）按二进制存储换算（1GB = 1024MB = 1024×1024 KB）：\n1.5 GB = 1.5 × 1024 × 1024 KB = 1,572,864 KB\n所需数据块数 = 1,572,864 KB / 8 KB = 196,608 个数据块。\n\n（2）同步配合过程：\n- 信号量含义：empty=1 表示单缓冲区空闲可写；full=0 表示缓冲区暂无数据可读。\n- Producer（采集进程）：\n  ① 采集生成数据；\n  ② 执行 P(empty)（若缓冲区满则阻塞，否则 empty 变为 0 占用缓冲区）；\n  ③ 将数据写入缓冲区；\n  ④ 执行 V(full)（使 full 变为 1，唤醒可能阻塞的 Consumer）。\n- Consumer（处理进程）：\n  ① 执行 P(full)（若无数据则阻塞，否则 full 变为 0 取出数据）；\n  ② 从缓冲区读取数据；\n  ③ 执行 V(empty)（使 empty 变为 1，通知 Producer 缓冲区已空）；\n  ④ 处理数据。\n由于 empty + full ≤ 1，同一时刻至多只有一个进程访问缓冲区，既实现先生产后消费的同步，又天然避免了读写冲突。",
+      e:"第(1)问关键在于 1GB = 1024² KB；第(2)问先解释 empty 与 full 的含义，再写出 Producer/Consumer 的 P/V 顺序。",
+      k:"进程同步与互斥"
+    },
+    {
+      n:3,
+      q:"【PDF 综合题 3】图书馆阅览室 PV 同步：\n阅览室最多同时允许 40 人进入，少于 40 人可直接进入，否则在外等待。\n（1）定义合适信号量，给出初始值及不同取值的含义。（3分）\n（2）补充完整 COBEGIN PROCESS Visitor_i (i=1,2,...) 代码框架中的 P、V 操作。（4分）\n（3）若某一时段最多有 N 位访客（N ≥ 40）尝试进入，写出信号量在整个运行期间的可能取值范围（最小值和最大值）。（3分）",
+      a:"（1）定义信号量 S（表示阅览室当前剩余空座位数），初始值 S = 40。\n取值含义：\n- S > 0：阅览室尚有 S 个空位，访客可直接进入；\n- S = 0：阅览室刚好满员（40人），门外无人等待；\n- S < 0：阅览室已满，且门外有 |S| 位访客正在阻塞等待。\n\n（2）代码框架：\nCOBEGIN PROCESS Visitor_i (i = 1, 2, ...)\nBegin\n    P(S);   // wait(S)，申请进入阅览室\n    // 进入阅览室\n    查阅资料;\n    // 离开阅览室\n    V(S);   // signal(S)，离开并释放名额\nEnd\nCOEND\n\n（3）取值范围：\n- 最大值：40（无人进入或全部离开时）\n- 最小值：40 - N（40人在内，其余 N-40 人均在 P(S) 处阻塞等待）\n故取值范围为 [40 - N, 40]。",
+      e:"信号量范围通用规律：初值为 m，最多 N 个并发申请者，则范围为 [m - N, m]。",
+      k:"进程同步与互斥"
+    },
+    {
+      n:4,
+      q:"【PDF 综合题 4】微型 OS 内存分配与 SJF 调度：\n（1）X 型进程需 2GB 内存，Y 型需 3GB，Z 型需 5GB。系统共有 12GB 可用内存，已运行 1 个 X 型和 1 个 Y 型进程，在不超可用内存前提下，最多还能启动多少个 Z 型进程？（6分）\n（2）OS 采用非抢占式最短作业优先（SJF）调度策略，五个任务 T1~T5 预计运行时间分别为 7、1、4、2、3 分钟，几乎同时到达，写出它们的执行顺序。（9分）",
+      a:"（1）剩余可用内存 = 12 - 2 - 3 = 7 GB。\n每个 Z 型进程需要 5 GB，⌊7 / 5⌋ = 1（启动 1 个后仅剩 2 GB，不足以启动第 2 个）。\n结论：最多还能启动 1 个 Z 型进程。\n\n（2）五任务运行时间：T1(7), T2(1), T3(4), T4(2), T5(3)，同时到达。\n按 SJF 运行时间由短到长排序：\nT2 (1分钟) → T4 (2分钟) → T5 (3分钟) → T3 (4分钟) → T1 (7分钟)。\n（各任务完成时刻分别为 1, 3, 6, 10, 17，平均周转时间 7.4 分钟，平均等待时间 4.0 分钟）",
+      e:"可切换回「知识精讲」标签页中的调度模拟器直观查看时间线与周转时间！",
+      k:"处理机调度"
+    }
+  ];
+
+  // Unified flat list of 196 questions
+  const ALL_QUESTIONS = [
+    ...TF_DATA.map(x => ({id:`TF-${x.n}`, type:'TF', typeLabel:'判断题', num:x.n, q:x.q, ans:x.a, exp:x.e, kp:x.k})),
+    ...FB_DATA.map(x => ({id:`FB-${x.n}`, type:'FB', typeLabel:'填空题', num:x.n, q:x.q, blanks:x.b, exp:x.e, kp:x.k})),
+    ...MC_DATA.map(x => ({id:`MC-${x.n}`, type:'MC', typeLabel:'单选题', num:x.n, q:x.q, opts:x.o, ans:x.a, exp:x.e, kp:x.k})),
+    ...SA_DATA.map(x => ({id:`SA-${x.n}`, type:'SA', typeLabel:'简答题', num:x.n, q:x.q, ansText:x.a, exp:x.e, kp:x.k})),
+    ...APP_DATA.map(x => ({id:`APP-${x.n}`, type:'APP', typeLabel:'综合应用题', num:x.n, q:x.q, ansText:x.a, exp:x.e, kp:x.k}))
+  ];
+
+  const ALL_KPS = Array.from(new Set(ALL_QUESTIONS.map(q => q.kp)));
+
+  // ==================== STATE & STORAGE ====================
+  const STORAGE_KEY = 'os_exam_prep_v1';
+  let state = {
+    // results: { [id]: { correct: boolean, userAns: any } }
+    results: {},
+    bookmarks: {},
+    tab: 'guide',
+    prac: { type: 'ALL', kp: 'ALL', status: 'ALL', search: '', idx: 0 }
+  };
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          state.results = parsed.results || {};
+          state.bookmarks = parsed.bookmarks || {};
+        }
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        results: state.results,
+        bookmarks: state.bookmarks
+      }));
+    } catch (e) {}
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  // ==================== HEADER STATS & KP MAP ====================
+  function updateHeaderStats() {
+    const entries = Object.values(state.results);
+    const done = entries.length;
+    const correct = entries.filter(r => r.correct).length;
+    const wrong = entries.filter(r => !r.correct).length;
+    const bm = Object.keys(state.bookmarks).filter(k => state.bookmarks[k]).length;
+
+    document.getElementById('stat-done').textContent = done;
+    document.getElementById('stat-acc').textContent = done ? Math.round((correct / done) * 100) + '%' : '--%';
+    document.getElementById('stat-wrong').textContent = wrong;
+    document.getElementById('hdr-wrong-count').textContent = wrong;
+    document.getElementById('stat-bm').textContent = bm;
+  }
+
+  function renderKpGrid() {
+    const grid = document.getElementById('kp-grid');
+    grid.innerHTML = ALL_KPS.map(kp => {
+      const qs = ALL_QUESTIONS.filter(q => q.kp === kp);
+      const done = qs.filter(q => state.results[q.id]).length;
+      const ok = qs.filter(q => state.results[q.id]?.correct).length;
+      const pct = qs.length ? Math.round((done / qs.length) * 100) : 0;
+      return `
+        <button data-jump-kp="${escapeHtml(kp)}" class="text-left p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] hover:border-[var(--primary)] transition space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-semibold text-xs sm:text-sm">${escapeHtml(kp)}</span>
+            <span class="text-xs px-1.5 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">${qs.length} 题</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-[var(--card)] overflow-hidden">
+            <div class="h-full bg-[var(--primary)]" style="width:${pct}%"></div>
+          </div>
+          <div class="flex justify-between text-xs text-[var(--muted-foreground)]">
+            <span>已做 ${done}/${qs.length}</span>
+            <span>正确 ${ok}</span>
+          </div>
+        </button>
+      `;
+    }).join('');
+
+    grid.querySelectorAll('[data-jump-kp]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.prac.type = 'ALL';
+        state.prac.kp = btn.dataset.jumpKp;
+        state.prac.status = 'ALL';
+        state.prac.search = '';
+        state.prac.idx = 0;
+        syncPracticeFiltersUI();
+        switchTab('practice');
+      });
+    });
+  }
+
+  // ==================== SIMULATORS ====================
+  function runPageSim() {
+    const rawSeq = document.getElementById('sim-seq').value.trim();
+    const pages = rawSeq.split(/[\s,，]+/).filter(Boolean);
+    const cap = Math.max(1, Math.min(8, parseInt(document.getElementById('sim-frames').value, 10) || 3));
+    const algo = document.getElementById('sim-algo').value;
+    const out = document.getElementById('sim-pr-result');
+
+    if (!pages.length) {
+      out.innerHTML = '<div class="text-[var(--muted-foreground)]">请输入有效的页面序列。</div>';
+      return;
+    }
+
+    let frames = [];
+    let lastUsed = {};
+    let faults = 0, replacements = 0;
+    const steps = [];
+
+    pages.forEach((p, idx) => {
+      const hit = frames.includes(p);
+      let evicted = null;
+      if (!hit) {
+        faults++;
+        if (frames.length < cap) {
+          frames.push(p);
+        } else {
+          replacements++;
+          if (algo === 'FIFO') {
+            evicted = frames.shift();
+            frames.push(p);
+          } else if (algo === 'LRU') {
+            let lruPage = frames[0];
+            let minT = lastUsed[lruPage] ?? -1;
+            for (const f of frames) {
+              if ((lastUsed[f] ?? -1) < minT) {
+                minT = lastUsed[f] ?? -1;
+                lruPage = f;
+              }
+            }
+            evicted = lruPage;
+            frames = frames.map(f => f === lruPage ? p : f);
+          } else if (algo === 'OPT') {
+            let victim = frames[0], farthest = -1;
+            for (const f of frames) {
+              const nextIdx = pages.indexOf(f, idx + 1);
+              if (nextIdx === -1) { victim = f; break; }
+              if (nextIdx > farthest) { farthest = nextIdx; victim = f; }
+            }
+            evicted = victim;
+            frames = frames.map(f => f === victim ? p : f);
+          }
+        }
+      }
+      lastUsed[p] = idx;
+      steps.push({ step: idx + 1, page: p, hit, evicted, snapshot: [...frames] });
+    });
+
+    const faultRate = ((faults / pages.length) * 100).toFixed(1);
+    out.innerHTML = `
+      <div class="flex flex-wrap gap-3 p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+        <span>总访问：<strong>${pages.length}</strong> 次</span>
+        <span class="text-[var(--error)]">缺页：<strong>${faults}</strong> 次 (${faultRate}%)</span>
+        <span class="text-[var(--warning)]">页面置换：<strong>${replacements}</strong> 次</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs border-collapse">
+          <thead>
+            <tr class="bg-[var(--content)] border-b border-[var(--border)]">
+              <th class="p-1.5 text-left">步序</th>
+              <th class="p-1.5 text-left">访问</th>
+              <th class="p-1.5 text-left">内存块状态</th>
+              <th class="p-1.5 text-left">结果</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--card-border)]">
+            ${steps.map(s => `
+              <tr>
+                <td class="p-1.5 font-mono">${s.step}</td>
+                <td class="p-1.5 font-mono font-bold">${escapeHtml(s.page)}</td>
+                <td class="p-1.5 font-mono">[${s.snapshot.map(escapeHtml).join(', ')}]</td>
+                <td class="p-1.5">${s.hit
+                  ? '<span class="text-[var(--success)] font-medium">命中</span>'
+                  : (s.evicted !== null
+                      ? `<span class="text-[var(--error)]">置换淘汰 ${escapeHtml(s.evicted)}</span>`
+                      : '<span class="text-[var(--warning)]">缺页装入</span>')
+                }</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  function runSchedSim() {
+    const raw = document.getElementById('sim-jobs').value.trim();
+    const algo = document.getElementById('sim-sched-algo').value;
+    const out = document.getElementById('sim-sched-result');
+    const items = raw.split(/[,，]+/).map(s => s.trim()).filter(Boolean).map((s, idx) => {
+      const parts = s.split(/[:：]/);
+      if (parts.length >= 2) {
+        return { name: parts[0].trim(), burst: Math.max(0.1, parseFloat(parts[1]) || 1), order: idx };
+      }
+      return { name: 'T' + (idx + 1), burst: Math.max(0.1, parseFloat(parts[0]) || 1), order: idx };
+    });
+    if (!items.length) {
+      out.innerHTML = '<div class="text-[var(--muted-foreground)]">请输入任务列表。</div>';
+      return;
+    }
+    const sorted = [...items];
+    if (algo === 'SJF') sorted.sort((a, b) => a.burst - b.burst || a.order - b.order);
+
+    let time = 0;
+    const rows = sorted.map(j => {
+      const start = time;
+      const finish = +(time + j.burst).toFixed(2);
+      time = finish;
+      return { ...j, start, finish, wait: start, turn: finish };
+    });
+    const avgTurn = (rows.reduce((a, r) => a + r.turn, 0) / rows.length).toFixed(2);
+    const avgWait = (rows.reduce((a, r) => a + r.wait, 0) / rows.length).toFixed(2);
+
+    out.innerHTML = `
+      <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-1">
+        <div>执行顺序：<strong class="font-mono">${rows.map(r => escapeHtml(r.name)).join(' → ')}</strong></div>
+        <div class="text-[var(--muted-foreground)]">平均周转时间：<strong>${avgTurn}</strong> ｜ 平均等待时间：<strong>${avgWait}</strong></div>
+      </div>
+      <div class="flex w-full h-7 rounded-lg overflow-hidden border border-[var(--border)]">
+        ${rows.map((r, i) => {
+          const pct = (r.burst / time) * 100;
+          const colorVar = `var(--chart-${(i % 6) + 1})`;
+          return `<div title="${escapeHtml(r.name)}: ${r.start}~${r.finish}" style="width:${pct}%;background-color:${colorVar};" class="flex items-center justify-center text-xs font-mono font-semibold text-[var(--primary-foreground)] truncate px-1">${escapeHtml(r.name)}</div>`;
+        }).join('')}
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs border-collapse">
+          <thead>
+            <tr class="bg-[var(--content)] border-b border-[var(--border)] text-left">
+              <th class="p-1.5">任务</th><th class="p-1.5">运行</th><th class="p-1.5">等待</th><th class="p-1.5">完成(周转)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--card-border)]">
+            ${rows.map(r => `
+              <tr>
+                <td class="p-1.5 font-mono font-semibold">${escapeHtml(r.name)}</td>
+                <td class="p-1.5 font-mono">${r.burst}</td>
+                <td class="p-1.5 font-mono">${r.wait}</td>
+                <td class="p-1.5 font-mono">${r.finish}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  // ==================== PRACTICE MODE ====================
+  function getFilteredPracticeList() {
+    const { type, kp, status, search } = state.prac;
+    const kw = search.trim().toLowerCase();
+    return ALL_QUESTIONS.filter(q => {
+      if (type !== 'ALL' && q.type !== type) return false;
+      if (kp !== 'ALL' && q.kp !== kp) return false;
+      if (status === 'UNANSWERED' && state.results[q.id]) return false;
+      if (status === 'WRONG' && (!state.results[q.id] || state.results[q.id].correct)) return false;
+      if (status === 'BOOKMARK' && !state.bookmarks[q.id]) return false;
+      if (kw) {
+        const hay = (q.q + ' ' + q.exp + ' ' + q.kp + ' ' + (q.ansText || '') + ' ' + (q.blanks ? q.blanks.join(' ') : '')).toLowerCase();
+        if (!hay.includes(kw)) return false;
+      }
+      return true;
+    });
+  }
+
+  function syncPracticeFiltersUI() {
+    document.querySelectorAll('#prac-type-pills button').forEach(b => {
+      const active = b.dataset.type === state.prac.type;
+      b.className = active
+        ? 'pill-active text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)]'
+        : 'text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)]';
+    });
+    document.getElementById('prac-kp').value = state.prac.kp;
+    document.getElementById('prac-status').value = state.prac.status;
+    document.getElementById('prac-search').value = state.prac.search;
+  }
+
+  function normalizeText(s) {
+    return String(s || '')
+      .toLowerCase()
+      .replace(/[（）()【】\[\]\s、,，.。;；:：\-—]/g, '');
+  }
+
+  function checkBlankMatch(userVal, expectedRaw) {
+    const u = normalizeText(userVal);
+    if (!u) return false;
+    // split alternatives inside parentheses or slashes
+    const expanded = expectedRaw.replace(/[（(]([^）)]+)[）)]/g, '/$1').split(/[\/、或]/).map(normalizeText).filter(Boolean);
+    return expanded.some(alt => alt === u || (u.length >= 2 && (alt.includes(u) || u.includes(alt))));
+  }
+
+  function renderPractice() {
+    const list = getFilteredPracticeList();
+    const card = document.getElementById('prac-card');
+    const navCells = document.getElementById('prac-nav-cells');
+
+    if (state.prac.idx >= list.length) state.prac.idx = Math.max(0, list.length - 1);
+
+    // Nav Grid
+    navCells.innerHTML = list.map((q, i) => {
+      const r = state.results[q.id];
+      let cls = 'bg-[var(--content)] border-[var(--border)]';
+      if (r) cls = r.correct ? 'bg-[var(--success)] text-[var(--primary-foreground)] border-[var(--success)]' : 'bg-[var(--error)] text-[var(--primary-foreground)] border-[var(--error)]';
+      if (i === state.prac.idx) cls += ' ring-2 ring-[var(--primary)]';
+      return `<button data-pidx="${i}" class="text-xs px-2 py-1 rounded border font-mono ${cls}">${q.type}${q.num}</button>`;
+    }).join('');
+    navCells.querySelectorAll('[data-pidx]').forEach(b => {
+      b.addEventListener('click', () => { state.prac.idx = +b.dataset.pidx; renderPractice(); });
+    });
+
+    if (!list.length) {
+      card.innerHTML = `
+        <div class="text-center py-10 space-y-2">
+          <div class="text-sm font-semibold">当前筛选条件下没有题目</div>
+          <div class="text-xs text-[var(--muted-foreground)]">尝试切换题型、知识点或清除搜索关键词</div>
+        </div>
+      `;
+      return;
+    }
+
+    const q = list[state.prac.idx];
+    const res = state.results[q.id];
+    const isBm = !!state.bookmarks[q.id];
+
+    let bodyHtml = '';
+    if (q.type === 'TF') {
+      bodyHtml = `
+        <div class="grid grid-cols-2 gap-3">
+          ${[true, false].map(val => {
+            const label = val ? '正确 (√)' : '错误 (×)';
+            let cls = 'bg-[var(--content)] border-[var(--border)] hover:border-[var(--primary)]';
+            if (res) {
+              if (q.ans === val) cls = 'border-[var(--success)] bg-[var(--success)]/15 font-semibold';
+              else if (res.userAns === val) cls = 'border-[var(--error)] bg-[var(--error)]/15';
+            }
+            return `<button data-tf="${val}" class="opt-btn text-sm py-3 px-4 rounded-xl border text-left ${cls}">${label}</button>`;
+          }).join('')}
+        </div>
+      `;
+    } else if (q.type === 'MC') {
+      const letters = ['A', 'B', 'C', 'D'];
+      bodyHtml = `
+        <div class="space-y-2">
+          ${q.opts.map((opt, idx) => {
+            let cls = 'bg-[var(--content)] border-[var(--border)] hover:border-[var(--primary)]';
+            if (res) {
+              if (q.ans === idx) cls = 'border-[var(--success)] bg-[var(--success)]/15 font-semibold';
+              else if (res.userAns === idx) cls = 'border-[var(--error)] bg-[var(--error)]/15';
+            }
+            return `<button data-mc="${idx}" class="opt-btn w-full text-left text-xs sm:text-sm py-2.5 px-3.5 rounded-xl border flex items-start gap-2.5 ${cls}">
+              <span class="font-mono font-bold shrink-0">${letters[idx]}.</span>
+              <span>${escapeHtml(opt)}</span>
+            </button>`;
+          }).join('')}
+        </div>
+      `;
+    } else if (q.type === 'FB') {
+      const savedVals = Array.isArray(res?.userAns) ? res.userAns : [];
+      bodyHtml = `
+        <div class="space-y-2.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            ${q.blanks.map((b, i) => `
+              <label class="block text-xs">
+                <span class="text-[var(--muted-foreground)]">第 ${i + 1} 空</span>
+                <input data-fb-idx="${i}" type="text" value="${escapeHtml(savedVals[i] || '')}" placeholder="输入第 ${i + 1} 空答案..." class="mt-1 w-full px-3 py-2 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs sm:text-sm" />
+              </label>
+            `).join('')}
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-fb-check" class="text-xs px-3.5 py-2 rounded-lg font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">核对参考答案</button>
+            ${res ? `
+              <button data-self-grade="true" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--success)] text-[var(--success)]">我答对了</button>
+              <button data-self-grade="false" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--error)] text-[var(--error)]">记入错题</button>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    } else {
+      const savedTxt = typeof res?.userAns === 'string' ? res.userAns : '';
+      bodyHtml = `
+        <div class="space-y-2.5">
+          <textarea id="sa-input" rows="4" placeholder="在此写下你的答题思路或计算步骤（可选）..." class="w-full p-3 rounded-xl bg-[var(--content)] border border-[var(--border)] text-xs sm:text-sm">${escapeHtml(savedTxt)}</textarea>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-sa-reveal" class="text-xs px-3.5 py-2 rounded-lg font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">${res ? '刷新显示参考答案' : '查看参考答案与解析'}</button>
+            <button data-self-grade="true" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--success)] text-[var(--success)]">已掌握 ✓</button>
+            <button data-self-grade="false" class="text-xs px-3 py-1.5 rounded-lg border border-[var(--error)] text-[var(--error)]">需巩固（记入错题）</button>
+          </div>
+        </div>
+      `;
+    }
+
+    let feedbackHtml = '';
+    if (res) {
+      let ansLine = '';
+      if (q.type === 'TF') ansLine = q.ans ? '正确' : '错误';
+      else if (q.type === 'MC') ansLine = ['A', 'B', 'C', 'D'][q.ans] + '. ' + q.opts[q.ans];
+      else if (q.type === 'FB') ansLine = q.blanks.join('；');
+      else ansLine = q.ansText;
+
+      feedbackHtml = `
+        <div class="p-3.5 rounded-xl bg-[var(--content)] border ${res.correct ? 'border-[var(--success)]' : 'border-[var(--error)]'} space-y-2 text-xs sm:text-sm">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-bold ${res.correct ? 'text-[var(--success)]' : 'text-[var(--error)]'}">
+              ${res.correct ? '✓ 回答正确 / 已掌握' : '✗ 回答有误 / 需加强'}
+            </span>
+          </div>
+          <div><span class="font-semibold">【参考答案】</span><div class="prose-pre mt-1">${escapeHtml(ansLine)}</div></div>
+          ${q.exp ? `<div><span class="font-semibold">【解析】</span><span class="text-[var(--muted-foreground)]">${escapeHtml(q.exp)}</span></div>` : ''}
+        </div>
+      `;
+    }
+
+    card.innerHTML = `
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[var(--card-border)]">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">${q.typeLabel} #${q.num}</span>
+          <span class="px-2 py-0.5 rounded bg-[var(--content)] border border-[var(--border)]">${escapeHtml(q.kp)}</span>
+          <span class="text-[var(--muted-foreground)] font-mono">${state.prac.idx + 1} / ${list.length}</span>
+        </div>
+        <button id="btn-bm" class="text-xs px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--content)]">
+          ${isBm ? '★ 已收藏' : '☆ 收藏'}
+        </button>
+      </div>
+
+      <div class="text-sm sm:text-base font-medium leading-relaxed prose-pre">${escapeHtml(q.q)}</div>
+
+      ${bodyHtml}
+      ${feedbackHtml}
+
+      <div class="flex items-center justify-between pt-2 border-t border-[var(--card-border)]">
+        <button id="btn-prev" ${state.prac.idx === 0 ? 'disabled' : ''} class="text-xs px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)] disabled:opacity-40">← 上一题</button>
+        <div class="text-xs text-[var(--muted-foreground)] hidden sm:block">快捷键：← / → 切题</div>
+        <button id="btn-next" ${state.prac.idx >= list.length - 1 ? 'disabled' : ''} class="text-xs px-3.5 py-2 rounded-lg border border-[var(--border)] bg-[var(--content)] disabled:opacity-40">下一题 →</button>
+      </div>
+    `;
+
+    // Bind events
+    card.querySelectorAll('[data-tf]').forEach(b => {
+      b.addEventListener('click', () => {
+        const val = b.dataset.tf === 'true';
+        state.results[q.id] = { correct: val === q.ans, userAns: val };
+        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+      });
+    });
+
+    card.querySelectorAll('[data-mc]').forEach(b => {
+      b.addEventListener('click', () => {
+        const val = +b.dataset.mc;
+        state.results[q.id] = { correct: val === q.ans, userAns: val };
+        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+      });
+    });
+
+    const fbBtn = document.getElementById('btn-fb-check');
+    if (fbBtn) {
+      fbBtn.addEventListener('click', () => {
+        const vals = Array.from(card.querySelectorAll('[data-fb-idx]')).map(inp => inp.value.trim());
+        const allMatch = q.blanks.every((b, i) => checkBlankMatch(vals[i], b));
+        state.results[q.id] = { correct: allMatch, userAns: vals };
+        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+      });
+    }
+
+    const saReveal = document.getElementById('btn-sa-reveal');
+    if (saReveal) {
+      saReveal.addEventListener('click', () => {
+        const txt = document.getElementById('sa-input').value;
+        const prevCorrect = state.results[q.id]?.correct ?? true;
+        state.results[q.id] = { correct: prevCorrect, userAns: txt };
+        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+      });
+    }
+
+    card.querySelectorAll('[data-self-grade]').forEach(b => {
+      b.addEventListener('click', () => {
+        const ok = b.dataset.selfGrade === 'true';
+        let ua = state.results[q.id]?.userAns;
+        if (q.type === 'SA' || q.type === 'APP') ua = document.getElementById('sa-input')?.value || '';
+        if (q.type === 'FB') ua = Array.from(card.querySelectorAll('[data-fb-idx]')).map(inp => inp.value.trim());
+        state.results[q.id] = { correct: ok, userAns: ua };
+        saveState(); updateHeaderStats(); renderKpGrid(); renderPractice();
+      });
+    });
+
+    document.getElementById('btn-bm').addEventListener('click', () => {
+      state.bookmarks[q.id] = !state.bookmarks[q.id];
+      saveState(); updateHeaderStats(); renderPractice();
+    });
+
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      if (state.prac.idx > 0) { state.prac.idx--; renderPractice(); }
+    });
+    document.getElementById('btn-next').addEventListener('click', () => {
+      if (state.prac.idx < list.length - 1) { state.prac.idx++; renderPractice(); }
+    });
+  }
+
+  // ==================== MOCK EXAM ====================
+  let examSession = null;
+  let examTimerHandle = null;
+
+  function shufflePick(arr, count) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy.slice(0, Math.min(count, copy.length));
+  }
+
+  function startExam(counts, mins) {
+    const items = [
+      ...shufflePick(ALL_QUESTIONS.filter(q => q.type === 'TF'), counts.TF).map(q => ({...q, pts:1})),
+      ...shufflePick(ALL_QUESTIONS.filter(q => q.type === 'FB'), counts.FB).map(q => ({...q, pts:1})),
+      ...shufflePick(ALL_QUESTIONS.filter(q => q.type === 'MC'), counts.MC).map(q => ({...q, pts:2})),
+      ...shufflePick(ALL_QUESTIONS.filter(q => q.type === 'SA'), counts.SA).map(q => ({...q, pts:5})),
+      ...shufflePick(ALL_QUESTIONS.filter(q => q.type === 'APP'), counts.APP).map(q => ({...q, pts:10}))
+    ];
+    if (!items.length) return;
+    examSession = {
+      items,
+      answers: {},
+      submitted: false,
+      secondsLeft: mins > 0 ? mins * 60 : null
+    };
+    document.getElementById('exam-setup').classList.add('hidden');
+    document.getElementById('exam-active').classList.remove('hidden');
+    document.getElementById('exam-summary').classList.add('hidden');
+    document.getElementById('btn-submit-exam').classList.remove('hidden');
+
+    clearInterval(examTimerHandle);
+    updateExamTimerUI();
+    if (examSession.secondsLeft !== null) {
+      examTimerHandle = setInterval(() => {
+        if (!examSession || examSession.submitted) { clearInterval(examTimerHandle); return; }
+        examSession.secondsLeft--;
+        updateExamTimerUI();
+        if (examSession.secondsLeft <= 0) submitExam();
+      }, 1000);
+    }
+    renderExamList();
+  }
+
+  function updateExamTimerUI() {
+    const el = document.getElementById('ex-timer');
+    if (!examSession || examSession.secondsLeft === null) {
+      el.textContent = '不限时';
+      return;
+    }
+    const m = Math.floor(examSession.secondsLeft / 60);
+    const s = examSession.secondsLeft % 60;
+    el.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  }
+
+  function updateExamProgress() {
+    if (!examSession) return;
+    const answered = examSession.items.filter(q => {
+      const a = examSession.answers[q.id];
+      if (a === undefined || a === null) return false;
+      if (Array.isArray(a)) return a.some(v => v.trim() !== '');
+      if (typeof a === 'string') return a.trim() !== '';
+      return true;
+    }).length;
+    document.getElementById('ex-progress').textContent = `已作答 ${answered} / ${examSession.items.length}`;
+  }
+
+  function renderExamList() {
+    const listEl = document.getElementById('exam-list');
+    const letters = ['A', 'B', 'C', 'D'];
+    listEl.innerHTML = examSession.items.map((q, idx) => {
+      const ans = examSession.answers[q.id];
+      let inputHtml = '';
+      if (q.type === 'TF') {
+        inputHtml = `<div class="flex gap-2">${[true, false].map(v => `
+          <button data-ex-tf="${q.id}" data-val="${v}" ${examSession.submitted?'disabled':''} class="text-xs px-3 py-1.5 rounded-lg border ${ans === v ? 'pill-active' : 'bg-[var(--content)] border-[var(--border)]'}">${v ? '正确' : '错误'}</button>
+        `).join('')}</div>`;
+      } else if (q.type === 'MC') {
+        inputHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">${q.opts.map((o, i) => `
+          <button data-ex-mc="${q.id}" data-val="${i}" ${examSession.submitted?'disabled':''} class="text-left text-xs px-3 py-2 rounded-lg border ${ans === i ? 'pill-active' : 'bg-[var(--content)] border-[var(--border)]'}">${letters[i]}. ${escapeHtml(o)}</button>
+        `).join('')}</div>`;
+      } else if (q.type === 'FB') {
+        const vals = Array.isArray(ans) ? ans : [];
+        inputHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${q.blanks.map((_, i) => `
+          <input data-ex-fb="${q.id}" data-bidx="${i}" ${examSession.submitted?'disabled':''} value="${escapeHtml(vals[i] || '')}" placeholder="第 ${i + 1} 空" class="text-xs px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)]" />
+        `).join('')}</div>`;
+      } else {
+        inputHtml = `<textarea data-ex-sa="${q.id}" ${examSession.submitted?'disabled':''} rows="3" placeholder="作答区..." class="w-full text-xs p-2.5 rounded-lg bg-[var(--content)] border border-[var(--border)]">${escapeHtml(ans || '')}</textarea>`;
+      }
+
+      let reviewHtml = '';
+      if (examSession.submitted) {
+        let isOk = false;
+        let ref = '';
+        if (q.type === 'TF') { isOk = ans === q.ans; ref = q.ans ? '正确' : '错误'; }
+        else if (q.type === 'MC') { isOk = ans === q.ans; ref = letters[q.ans] + '. ' + q.opts[q.ans]; }
+        else if (q.type === 'FB') { isOk = Array.isArray(ans) && q.blanks.every((b, i) => checkBlankMatch(ans[i], b)); ref = q.blanks.join('；'); }
+        else { isOk = null; ref = q.ansText; }
+
+        const badge = isOk === true
+          ? `<span class="text-[var(--success)] font-bold">✓ 得分 ${q.pts}</span>`
+          : (isOk === false ? `<span class="text-[var(--error)] font-bold">✗ 0 分</span>` : `<span class="text-[var(--warning)] font-bold">主观题（满分 ${q.pts} 分，请对照自评）</span>`);
+        reviewHtml = `
+          <div class="mt-2 p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs space-y-1">
+            <div>${badge}</div>
+            <div><strong>参考答案：</strong><span class="prose-pre">${escapeHtml(ref)}</span></div>
+            ${q.exp ? `<div class="text-[var(--muted-foreground)]"><strong>解析：</strong>${escapeHtml(q.exp)}</div>` : ''}
+          </div>
+        `;
+      }
+
+      return `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 sm:p-4 space-y-2.5">
+          <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+            <span>第 ${idx + 1} 题 · ${q.typeLabel}（${q.pts} 分）</span>
+            <span>${escapeHtml(q.kp)}</span>
+          </div>
+          <div class="text-xs sm:text-sm font-medium prose-pre">${escapeHtml(q.q)}</div>
+          ${inputHtml}
+          ${reviewHtml}
+        </div>
+      `;
+    }).join('');
+
+    // Listeners
+    listEl.querySelectorAll('[data-ex-tf]').forEach(b => b.addEventListener('click', () => {
+      examSession.answers[b.dataset.exTf] = b.dataset.val === 'true';
+      renderExamList(); updateExamProgress();
+    }));
+    listEl.querySelectorAll('[data-ex-mc]').forEach(b => b.addEventListener('click', () => {
+      examSession.answers[b.dataset.exMc] = +b.dataset.val;
+      renderExamList(); updateExamProgress();
+    }));
+    listEl.querySelectorAll('[data-ex-fb]').forEach(inp => inp.addEventListener('input', () => {
+      const id = inp.dataset.exFb;
+      if (!Array.isArray(examSession.answers[id])) examSession.answers[id] = [];
+      examSession.answers[id][+inp.dataset.bidx] = inp.value;
+      updateExamProgress();
+    }));
+    listEl.querySelectorAll('[data-ex-sa]').forEach(ta => ta.addEventListener('input', () => {
+      examSession.answers[ta.dataset.exSa] = ta.value;
+      updateExamProgress();
+    }));
+    updateExamProgress();
+  }
+
+  function submitExam() {
+    if (!examSession || examSession.submitted) return;
+    examSession.submitted = true;
+    clearInterval(examTimerHandle);
+    document.getElementById('btn-submit-exam').classList.add('hidden');
+
+    let objScore = 0, objTotal = 0, subjTotal = 0;
+    const wrongIds = [];
+    examSession.items.forEach(q => {
+      const ans = examSession.answers[q.id];
+      if (q.type === 'TF' || q.type === 'MC' || q.type === 'FB') {
+        objTotal += q.pts;
+        let ok = false;
+        if (q.type === 'TF') ok = ans === q.ans;
+        else if (q.type === 'MC') ok = ans === q.ans;
+        else ok = Array.isArray(ans) && q.blanks.every((b, i) => checkBlankMatch(ans[i], b));
+        if (ok) objScore += q.pts;
+        else wrongIds.push(q.id);
+        state.results[q.id] = { correct: ok, userAns: ans };
+      } else {
+        subjTotal += q.pts;
+      }
+    });
+    saveState(); updateHeaderStats(); renderKpGrid();
+
+    const summary = document.getElementById('exam-summary');
+    summary.classList.remove('hidden');
+    summary.innerHTML = `
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div class="text-base font-bold">客观题得分：<span class="text-[var(--primary)]">${objScore}</span> / ${objTotal} 分</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">另有主观题 ${subjTotal} 分，请对照下方参考答案自评；客观题错题（${wrongIds.length} 题）已自动记入错题本。</div>
+        </div>
+        <button id="btn-exam-retry-wrong" class="text-xs px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)]">去刷错题本</button>
+      </div>
+    `;
+    document.getElementById('btn-exam-retry-wrong').addEventListener('click', () => {
+      state.prac.type = 'ALL'; state.prac.kp = 'ALL'; state.prac.status = 'WRONG'; state.prac.search = ''; state.prac.idx = 0;
+      syncPracticeFiltersUI(); switchTab('practice');
+    });
+    renderExamList();
+  }
+
+  // ==================== BANK BROWSER ====================
+  function renderBank() {
+    const type = document.getElementById('bank-type').value;
+    const kp = document.getElementById('bank-kp').value;
+    const kw = document.getElementById('bank-search').value.trim().toLowerCase();
+    const showAns = document.getElementById('bank-show-ans').checked;
+
+    const filtered = ALL_QUESTIONS.filter(q => {
+      if (type !== 'ALL' && q.type !== type) return false;
+      if (kp !== 'ALL' && q.kp !== kp) return false;
+      if (kw) {
+        const hay = (q.q + ' ' + q.exp + ' ' + q.kp + ' ' + (q.ansText || '') + ' ' + (q.blanks ? q.blanks.join(' ') : '')).toLowerCase();
+        if (!hay.includes(kw)) return false;
+      }
+      return true;
+    });
+
+    document.getElementById('bank-count').textContent = `共匹配 ${filtered.length} 道题`;
+    const letters = ['A', 'B', 'C', 'D'];
+    document.getElementById('bank-list').innerHTML = filtered.map(q => {
+      let optsHtml = '';
+      if (q.type === 'MC') {
+        optsHtml = `<div class="grid grid-cols-1 sm:grid-cols-2 gap-1 text-xs mt-1.5 text-[var(--muted-foreground)]">${q.opts.map((o, i) => `<div>${letters[i]}. ${escapeHtml(o)}</div>`).join('')}</div>`;
+      }
+      let ansStr = '';
+      if (q.type === 'TF') ansStr = q.ans ? '正确' : '错误';
+      else if (q.type === 'MC') ansStr = letters[q.ans] + '. ' + q.opts[q.ans];
+      else if (q.type === 'FB') ansStr = q.blanks.join('；');
+      else ansStr = q.ansText;
+
+      return `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+          <div class="flex items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+            <span class="font-semibold text-[var(--foreground)]">${q.typeLabel} #${q.num}</span>
+            <span>${escapeHtml(q.kp)}</span>
+          </div>
+          <div class="text-xs sm:text-sm font-medium prose-pre">${escapeHtml(q.q)}</div>
+          ${optsHtml}
+          <details ${showAns ? 'open' : ''} class="text-xs pt-1 border-t border-[var(--card-border)]">
+            <summary class="cursor-pointer text-[var(--primary)] font-medium select-none">参考答案与解析</summary>
+            <div class="mt-1.5 space-y-1">
+              <div class="prose-pre"><strong>【答案】</strong>${escapeHtml(ansStr)}</div>
+              ${q.exp ? `<div class="text-[var(--muted-foreground)]"><strong>【解析】</strong>${escapeHtml(q.exp)}</div>` : ''}
+            </div>
+          </details>
+        </div>
+      `;
+    }).join('');
+  }
+
+  // ==================== NAVIGATION & INIT ====================
+  function switchTab(tabName) {
+    state.tab = tabName;
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      b.setAttribute('aria-selected', String(b.dataset.tab === tabName));
+    });
+    ['guide', 'practice', 'exam', 'bank'].forEach(p => {
+      document.getElementById('panel-' + p).classList.toggle('hidden', p !== tabName);
+    });
+    if (tabName === 'practice') renderPractice();
+    if (tabName === 'bank') renderBank();
+  }
+
+  function init() {
+    loadState();
+
+    // Populate KP dropdowns
+    const kpOpts = ALL_KPS.map(k => `<option value="${escapeHtml(k)}">${escapeHtml(k)}</option>`).join('');
+    document.getElementById('prac-kp').insertAdjacentHTML('beforeend', kpOpts);
+    document.getElementById('bank-kp').insertAdjacentHTML('beforeend', kpOpts);
+
+    // Tab clicks
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      b.addEventListener('click', () => switchTab(b.dataset.tab));
+    });
+
+    // Header actions
+    document.getElementById('btn-export-wrong').addEventListener('click', () => {
+      state.prac.type = 'ALL'; state.prac.kp = 'ALL'; state.prac.status = 'WRONG'; state.prac.search = ''; state.prac.idx = 0;
+      syncPracticeFiltersUI(); switchTab('practice');
+    });
+    document.getElementById('btn-reset-progress').addEventListener('click', () => {
+      if (confirm('确定清空所有做题记录与错题本吗？')) {
+        state.results = {}; state.bookmarks = {}; saveState();
+        updateHeaderStats(); renderKpGrid();
+        if (state.tab === 'practice') renderPractice();
+      }
+    });
+
+    // Simulators
+    ['sim-seq', 'sim-frames', 'sim-algo'].forEach(id => {
+      document.getElementById(id).addEventListener('input', runPageSim);
+    });
+    ['sim-jobs', 'sim-sched-algo'].forEach(id => {
+      document.getElementById(id).addEventListener('input', runSchedSim);
+    });
+    runPageSim();
+    runSchedSim();
+
+    // Practice filters
+    document.querySelectorAll('#prac-type-pills button').forEach(b => {
+      b.addEventListener('click', () => {
+        state.prac.type = b.dataset.type; state.prac.idx = 0;
+        syncPracticeFiltersUI(); renderPractice();
+      });
+    });
+    document.getElementById('prac-kp').addEventListener('change', e => { state.prac.kp = e.target.value; state.prac.idx = 0; renderPractice(); });
+    document.getElementById('prac-status').addEventListener('change', e => { state.prac.status = e.target.value; state.prac.idx = 0; renderPractice(); });
+    document.getElementById('prac-search').addEventListener('input', e => { state.prac.search = e.target.value; state.prac.idx = 0; renderPractice(); });
+    document.getElementById('btn-toggle-nav').addEventListener('click', () => {
+      document.getElementById('prac-nav-grid').classList.toggle('hidden');
+    });
+
+    // Keyboard shortcuts in practice mode
+    document.addEventListener('keydown', e => {
+      if (state.tab !== 'practice') return;
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+      if (e.key === 'ArrowLeft') document.getElementById('btn-prev')?.click();
+      if (e.key === 'ArrowRight') document.getElementById('btn-next')?.click();
+    });
+
+    // Exam events
+    document.getElementById('btn-start-exam').addEventListener('click', () => {
+      startExam({
+        TF: +document.getElementById('ex-cnt-tf').value || 0,
+        FB: +document.getElementById('ex-cnt-fb').value || 0,
+        MC: +document.getElementById('ex-cnt-mc').value || 0,
+        SA: +document.getElementById('ex-cnt-sa').value || 0,
+        APP: +document.getElementById('ex-cnt-app').value || 0
+      }, +document.getElementById('ex-duration').value || 0);
+    });
+    document.getElementById('btn-quick-sprint').addEventListener('click', () => {
+      startExam({ TF: 5, FB: 0, MC: 10, SA: 0, APP: 0 }, 15);
+    });
+    document.getElementById('btn-submit-exam').addEventListener('click', submitExam);
+    document.getElementById('btn-quit-exam').addEventListener('click', () => {
+      clearInterval(examTimerHandle);
+      examSession = null;
+      document.getElementById('exam-active').classList.add('hidden');
+      document.getElementById('exam-setup').classList.remove('hidden');
+    });
+
+    // Bank events
+    ['bank-type', 'bank-kp', 'bank-show-ans'].forEach(id => {
+      document.getElementById(id).addEventListener('change', renderBank);
+    });
+    document.getElementById('bank-search').addEventListener('input', renderBank);
+
+    updateHeaderStats();
+    renderKpGrid();
+  }
+
+  init();
+  </script>
+</body>
+</html>
